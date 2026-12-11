@@ -1,5 +1,9 @@
 {
   "companies": {
+    "020 Cisco Systems, Inc.": {
+      "brand_id": "020-cisco-systems-inc-24d16c9e",
+      "logo": "./assets/company-logos/logo-4e36d655a58f8f044035.webp"
+    },
     "15Five": {
       "brand_id": "15five-ee0fb84a",
       "logo": "./assets/company-logos/logo-a16d7e9304800f4bc762.webp"
@@ -19,10 +23,6 @@
     "1mind": {
       "brand_id": "1mind-b58943ec",
       "logo": "./assets/company-logos/logo-8f45f198137b9ae24ec5.webp"
-    },
-    "3M": {
-      "brand_id": "3m-a2b0b6da",
-      "logo": "./assets/company-logos/logo-ca95167806352ecaa565.webp"
     },
     "540": {
       "brand_id": "540-84f01dd9",
@@ -52,9 +52,9 @@
       "brand_id": "aarete-d7eb67f7",
       "logo": "./assets/company-logos/logo-fe442f2cdb6f5a9bf7a8.webp"
     },
-    "ABB": {
-      "brand_id": "abb-715edf8b",
-      "logo": "./assets/company-logos/logo-13619f2d4697025d094c.webp"
+    "ABC Supply": {
+      "brand_id": "abc-supply-b969bbf1",
+      "logo": "./assets/company-logos/logo-ae1f29b42ec4d57060d9.webp"
     },
     "AECOM": {
       "brand_id": "aecom-a1ebb2b4",
@@ -108,6 +108,10 @@
       "brand_id": "amax-fa9c9d57",
       "logo": "./assets/company-logos/logo-c5a720e92ba0247ce151.webp"
     },
+    "AMP": {
+      "brand_id": "amp-46855b39",
+      "logo": "./assets/company-logos/logo-e434269f6186ada4de8a.webp"
+    },
     "ANA": {
       "brand_id": "ana-24d4b96f",
       "logo": "./assets/company-logos/logo-6cd6ca2ebeca36b80780.webp"
@@ -155,6 +159,10 @@
     "AVER": {
       "brand_id": "aver-e533b0d6",
       "logo": "./assets/company-logos/logo-41cfa7c93d63c2f83eb3.webp"
+    },
+    "Aaon": {
+      "brand_id": "aaon-dc581c98",
+      "logo": "./assets/company-logos/logo-f4463ca3f8a072dfd8e9.webp"
     },
     "Aaru": {
       "brand_id": "aaru-6aeb875e",
@@ -236,10 +244,6 @@
       "brand_id": "additive-c8e14c39",
       "logo": "./assets/company-logos/logo-40f27afbc2df5ef8185e.webp"
     },
-    "Advancing Eco Agriculture": {
-      "brand_id": "advancing-eco-agriculture-bf17a517",
-      "logo": "./assets/company-logos/logo-581e3df284d67a60b6da.webp"
-    },
     "Aegis Ventures": {
       "brand_id": "aegis-ventures-7a16489b",
       "logo": "./assets/company-logos/logo-31a5ca52de0bdb6d8ee9.webp"
@@ -272,6 +276,10 @@
       "brand_id": "agate-software-f19aa277",
       "logo": "./assets/company-logos/logo-a3e4edaf23f420294a41.webp"
     },
+    "AgentDynamics": {
+      "brand_id": "agentdynamics-d596f7b9",
+      "logo": "./assets/company-logos/logo-da727d2e9c2af6f5e7b4.webp"
+    },
     "Agentio": {
       "brand_id": "agentio-dcf0eaec",
       "logo": "./assets/company-logos/logo-9017ad132951628d37eb.webp"
@@ -287,6 +295,10 @@
     "Agility Robotics": {
       "brand_id": "agility-robotics-4a49429f",
       "logo": "./assets/company-logos/logo-bababe97bf0fc0773b89.webp"
+    },
+    "Agilysys": {
+      "brand_id": "agilysys-f4556add",
+      "logo": "./assets/company-logos/logo-c3fb4eb400b14279411a.webp"
     },
     "Agoda": {
       "brand_id": "agoda-04cc66d0",
@@ -304,6 +316,10 @@
       "brand_id": "aikido-ea377f45",
       "logo": "./assets/company-logos/logo-c3114f40ab1c18cd4df8.webp"
     },
+    "Air Liquide": {
+      "brand_id": "air-liquide-277c4133",
+      "logo": "./assets/company-logos/logo-3f515eae464c4346425e.webp"
+    },
     "Air Methods": {
       "brand_id": "air-methods-b7cba18b",
       "logo": "./assets/company-logos/logo-1a92ab66fd6936dfb404.webp"
@@ -315,6 +331,10 @@
     "Airbus": {
       "brand_id": "airbus-36aa04f4",
       "logo": "./assets/company-logos/logo-32308ee9a8a5cee56d76.webp"
+    },
+    "Aircall.io, Inc.": {
+      "brand_id": "aircall-io-inc-ae940eb5",
+      "logo": "./assets/company-logos/logo-31e5f959d2c9523ccd2d.webp"
     },
     "Airwallex": {
       "brand_id": "airwallex-fb5ce3e0",
@@ -339,6 +359,10 @@
     "Aledade": {
       "brand_id": "aledade-e1f5f0d2",
       "logo": "./assets/company-logos/logo-84185db6f85922be9d38.webp"
+    },
+    "AlertMedia": {
+      "brand_id": "alertmedia-9c15dc61",
+      "logo": "./assets/company-logos/logo-3c5332ab79d384146601.webp"
     },
     "Alexander Dennis": {
       "brand_id": "alexander-dennis-60072765",
@@ -372,10 +396,6 @@
       "brand_id": "alloy-65d9d6c5",
       "logo": "./assets/company-logos/logo-1eaff3e2797f71333bbb.webp"
     },
-    "Allstate": {
-      "brand_id": "allstate-0baf38f5",
-      "logo": "./assets/company-logos/logo-efc84b29935e1086d1d0.webp"
-    },
     "Allworth Financial": {
       "brand_id": "allworth-financial-0aad27e4",
       "logo": "./assets/company-logos/logo-489806572b3469b03348.webp"
@@ -383,6 +403,10 @@
     "Allwyn Corp": {
       "brand_id": "allwyn-corp-f3260b31",
       "logo": "./assets/company-logos/logo-5e06df7fdf759e740e71.webp"
+    },
+    "Ally": {
+      "brand_id": "ally-7f41a1bd",
+      "logo": "./assets/company-logos/logo-26f80eaac339402b90eb.webp"
     },
     "Alpaca Health": {
       "brand_id": "alpaca-health-eec28c34",
@@ -436,10 +460,6 @@
       "brand_id": "ambrook-2862a729",
       "logo": "./assets/company-logos/logo-2de6757679c8bb4bbff6.webp"
     },
-    "Amcor": {
-      "brand_id": "amcor-499f2cf3",
-      "logo": "./assets/company-logos/logo-2e0dabbe1567923d678c.webp"
-    },
     "Amentum": {
       "brand_id": "amentum-3497591e",
       "logo": "./assets/company-logos/logo-c6b1405de58ec3a481af.webp"
@@ -447,6 +467,10 @@
     "AmeriSave Mortgage Corporation": {
       "brand_id": "amerisave-mortgage-corporation-370bd72d",
       "logo": "./assets/company-logos/logo-3826d07d52f55d02f970.webp"
+    },
+    "American Century Investments": {
+      "brand_id": "american-century-investments-cb895193",
+      "logo": "./assets/company-logos/logo-2d5f1888a22f498f7a8b.webp"
     },
     "American Electric Power": {
       "brand_id": "american-electric-power-f10a9460",
@@ -480,13 +504,17 @@
       "brand_id": "ameriprise-financial-60964cbb",
       "logo": "./assets/company-logos/logo-2b7304c9a909117bd639.webp"
     },
+    "Ameris Bank": {
+      "brand_id": "ameris-bank-10551657",
+      "logo": "./assets/company-logos/logo-69447bffacaa3721727b.webp"
+    },
     "Ames Construction": {
       "brand_id": "ames-construction-7938eb72",
       "logo": "./assets/company-logos/logo-dd33c7090c99b26ac988.webp"
     },
-    "Amgen": {
-      "brand_id": "amgen-48272715",
-      "logo": "./assets/company-logos/logo-7738857b9517b88f7fff.webp"
+    "Amex GBT": {
+      "brand_id": "amex-gbt-0787d6a8",
+      "logo": "./assets/company-logos/logo-ef20235265978ce886b2.webp"
     },
     "Ammortal Inc": {
       "brand_id": "ammortal-inc-385be3fc",
@@ -584,6 +612,10 @@
       "brand_id": "aperia-6cf0b643",
       "logo": "./assets/company-logos/logo-9e50ef8128cacb5ef5b6.webp"
     },
+    "Apex": {
+      "brand_id": "apex-846be5fc",
+      "logo": "./assets/company-logos/logo-c729972f526d2598c0e8.webp"
+    },
     "Apex Clean Energy": {
       "brand_id": "apex-clean-energy-8847918b",
       "logo": "./assets/company-logos/logo-8c7c762a31604a3c7c10.webp"
@@ -591,10 +623,6 @@
     "Apex Companies": {
       "brand_id": "apex-companies-548382b3",
       "logo": "./assets/company-logos/logo-118595bd3a688fd1c7f4.webp"
-    },
-    "Apex Service Partners": {
-      "brand_id": "apex-service-partners-fcf6cb4e",
-      "logo": "./assets/company-logos/logo-a6ad4b7563e36e8339b9.webp"
     },
     "Apex Technology, Inc.": {
       "brand_id": "apex-technology-inc-140ee528",
@@ -644,6 +672,10 @@
       "brand_id": "aprio-c55c9a3c",
       "logo": "./assets/company-logos/logo-a8e820b9a6b7d82076b1.webp"
     },
+    "Aquia": {
+      "brand_id": "aquia-1f47db5b",
+      "logo": "./assets/company-logos/logo-f4c869b8af9db1645e3c.webp"
+    },
     "Arbor Energy": {
       "brand_id": "arbor-energy-4f68c32a",
       "logo": "./assets/company-logos/logo-a163ab4920ad20695c6a.webp"
@@ -676,6 +708,10 @@
       "brand_id": "arista-networks-1095f172",
       "logo": "./assets/company-logos/logo-399094ecd10e3e95d763.webp"
     },
+    "Aristotle": {
+      "brand_id": "aristotle-9280c8db",
+      "logo": "./assets/company-logos/logo-c5a720e92ba0247ce151.webp"
+    },
     "ArkBlueCross": {
       "brand_id": "arkbluecross-d3ccc2f8",
       "logo": "./assets/company-logos/logo-4347672730b719770079.webp"
@@ -687,6 +723,10 @@
     "Armada": {
       "brand_id": "armada-f55121c2",
       "logo": "./assets/company-logos/logo-4ab37c378f0d8320fa6f.webp"
+    },
+    "Armstrong Fluid Technology": {
+      "brand_id": "armstrong-fluid-technology-084b934d",
+      "logo": "./assets/company-logos/logo-2b2b8664b7c383e4b2eb.webp"
     },
     "Arraylabs.Io": {
       "brand_id": "arraylabs-io-2799b511",
@@ -703,6 +743,10 @@
     "Arva Intelligence": {
       "brand_id": "arva-intelligence-5c9fed60",
       "logo": "./assets/company-logos/logo-069349da6a24d543b89c.webp"
+    },
+    "Arvato": {
+      "brand_id": "arvato-625ad023",
+      "logo": "./assets/company-logos/logo-364f4aac431d68f3fc7e.webp"
     },
     "Asana": {
       "brand_id": "asana-4de4a07a",
@@ -735,10 +779,6 @@
     "AssemblyAI": {
       "brand_id": "assemblyai-71e6d383",
       "logo": "./assets/company-logos/logo-21750d386e9fa4f52a3c.webp"
-    },
-    "Associated Electric Cooperative": {
-      "brand_id": "associated-electric-cooperative-093bcb1c",
-      "logo": "./assets/company-logos/logo-35f4d4cf56f785927c82.webp"
     },
     "Assort Health": {
       "brand_id": "assort-health-f3d05a0f",
@@ -779,6 +819,10 @@
     "Athletics": {
       "brand_id": "athletics-59ab849d",
       "logo": "./assets/company-logos/logo-ec61a425f06a3d68ca5a.webp"
+    },
+    "Atlantic Conservation Coalition": {
+      "brand_id": "atlantic-conservation-coalition-56d2ae06",
+      "logo": "./assets/company-logos/logo-ff6cc9d57e2641bd3d15.webp"
     },
     "Atlas": {
       "brand_id": "atlas-7c826025",
@@ -836,10 +880,6 @@
       "brand_id": "auto-club-enterprises-c8934bc9",
       "logo": "./assets/company-logos/logo-b05acd965ec6416ce89d.webp"
     },
-    "Auto-Owners": {
-      "brand_id": "auto-owners-79485ed0",
-      "logo": "./assets/company-logos/logo-20b06f731587262a4133.webp"
-    },
     "AutoZone": {
       "brand_id": "autozone-bc02f7ea",
       "logo": "./assets/company-logos/logo-b8c3a21b762be3fa987f.webp"
@@ -876,10 +916,6 @@
       "brand_id": "awetomaton-6df33864",
       "logo": "./assets/company-logos/logo-22804484b91a549bbb25.webp"
     },
-    "Axcelis": {
-      "brand_id": "axcelis-53b0fbc5",
-      "logo": "./assets/company-logos/logo-c8019eaeb14962e82898.webp"
-    },
     "Axiom Space": {
       "brand_id": "axiom-space-a4074992",
       "logo": "./assets/company-logos/logo-e69e92c385ceb4cf5100.webp"
@@ -899,10 +935,6 @@
     "BCore": {
       "brand_id": "bcore-0c56d1a2",
       "logo": "./assets/company-logos/logo-b2f1110d0ad5bcffe228.webp"
-    },
-    "BD": {
-      "brand_id": "bd-5e657ff6",
-      "logo": "./assets/company-logos/logo-85376f29d2198c39aa91.webp"
     },
     "BETA Technologies": {
       "brand_id": "beta-technologies-4e6ba2fa",
@@ -940,6 +972,10 @@
       "brand_id": "bny-mellon-e9992f5d",
       "logo": "./assets/company-logos/logo-58a0ed420705dff9f80d.webp"
     },
+    "BPD": {
+      "brand_id": "bpd-b9ed2704",
+      "logo": "./assets/company-logos/logo-fc5829ed1519085f4733.webp"
+    },
     "BRMi": {
       "brand_id": "brmi-ea4a8bd1",
       "logo": "./assets/company-logos/logo-b18fc893a13c9ac37324.webp"
@@ -964,10 +1000,6 @@
       "brand_id": "backblaze-7a03c4bb",
       "logo": "./assets/company-logos/logo-541b3d1c8c131b14f1d8.webp"
     },
-    "Badger Meter": {
-      "brand_id": "badger-meter-d0b114ea",
-      "logo": "./assets/company-logos/logo-01c85cc2d798ec811b6c.webp"
-    },
     "Bally's Intralot": {
       "brand_id": "bally-s-intralot-2e53bbd2",
       "logo": "./assets/company-logos/logo-d0e74fd9a37aca6bd59c.webp"
@@ -984,9 +1016,9 @@
       "brand_id": "barbaricum-1b594dec",
       "logo": "./assets/company-logos/logo-0788e83c7f60e3b749e6.webp"
     },
-    "Barclays": {
-      "brand_id": "barclays-71f566ab",
-      "logo": "./assets/company-logos/logo-0c1f3125ff0a13d4cdf7.webp"
+    "Barr": {
+      "brand_id": "barr-8fa319f9",
+      "logo": "./assets/company-logos/logo-cca959ea677c620b1798.webp"
     },
     "Barrios Technology": {
       "brand_id": "barrios-technology-2e077559",
@@ -1024,9 +1056,17 @@
       "brand_id": "beacon-biosignals-94d5bc87",
       "logo": "./assets/company-logos/logo-5c299e672dbae0603ef5.webp"
     },
+    "Bedrock Ocean Exploration": {
+      "brand_id": "bedrock-ocean-exploration-a9f253e4",
+      "logo": "./assets/company-logos/logo-e73e5dc01517914de2ed.webp"
+    },
     "Bedrock Robotics": {
       "brand_id": "bedrock-robotics-964da999",
       "logo": "./assets/company-logos/logo-fdfee651ac797f4230f9.webp"
+    },
+    "Behr Paint Company": {
+      "brand_id": "behr-paint-company-a4c3e6b7",
+      "logo": "./assets/company-logos/logo-b770bf5e411a373c5cfe.webp"
     },
     "Bellese": {
       "brand_id": "bellese-cabc27cc",
@@ -1076,6 +1116,10 @@
       "brand_id": "beyondsoft-d60cc4c6",
       "logo": "./assets/company-logos/logo-876b215671389841d9b8.webp"
     },
+    "Biamp": {
+      "brand_id": "biamp-b8ee8236",
+      "logo": "./assets/company-logos/logo-88ea4258fa0b615bf3e1.webp"
+    },
     "Bidgely, Inc": {
       "brand_id": "bidgely-inc-865cd6c4",
       "logo": "./assets/company-logos/logo-17784d9c8d6b12e26b2f.webp"
@@ -1112,10 +1156,6 @@
       "brand_id": "black-forest-labs-febedfca",
       "logo": "./assets/company-logos/logo-7a800aaf9ca2e4765cad.webp"
     },
-    "BlackRock": {
-      "brand_id": "blackrock-7e6578c2",
-      "logo": "./assets/company-logos/logo-178df6dc0c2bebd3bcf3.webp"
-    },
     "Blackcloak": {
       "brand_id": "blackcloak-9c3879fc",
       "logo": "./assets/company-logos/logo-f8c7af7bc5d7ffe02e95.webp"
@@ -1140,13 +1180,13 @@
       "brand_id": "block-496aca80",
       "logo": "./assets/company-logos/logo-767c7ae298ecc58682f7.webp"
     },
+    "Bloom Energy": {
+      "brand_id": "bloom-energy-23ef1c26",
+      "logo": "./assets/company-logos/logo-3d023b4039854ee71042.webp"
+    },
     "Blooming Health": {
       "brand_id": "blooming-health-ba3fdb2f",
       "logo": "./assets/company-logos/logo-17b30814e9283bacd3e7.webp"
-    },
-    "Blue Cross Blue Shield Association": {
-      "brand_id": "blue-cross-blue-shield-association-b9e8f9ce",
-      "logo": "./assets/company-logos/logo-85a3b83466878c89efcc.webp"
     },
     "Blue Energy": {
       "brand_id": "blue-energy-56b7a7c1",
@@ -1163,6 +1203,10 @@
     "Blue State": {
       "brand_id": "blue-state-2fa7ce2c",
       "logo": "./assets/company-logos/logo-b9ccfd12b7abc5a05955.webp"
+    },
+    "BlueFlag LLP": {
+      "brand_id": "blueflag-llp-4a1fa27e",
+      "logo": "./assets/company-logos/logo-3d0c181537b41e187bf7.webp"
     },
     "Bluebeam": {
       "brand_id": "bluebeam-8ae56be4",
@@ -1252,6 +1296,10 @@
       "brand_id": "braze-82c82540",
       "logo": "./assets/company-logos/logo-3146e7bc5f0668f50559.webp"
     },
+    "BreachLock": {
+      "brand_id": "breachlock-83eb3d78",
+      "logo": "./assets/company-logos/logo-f424a14a83f326c7ba5d.webp"
+    },
     "Brex": {
       "brand_id": "brex-9db728d1",
       "logo": "./assets/company-logos/logo-80ddd01cf3f6e407a1c1.webp"
@@ -1267,6 +1315,10 @@
     "Brillio": {
       "brand_id": "brillio-bd7ecbd9",
       "logo": "./assets/company-logos/logo-385f6cf7e8852116f294.webp"
+    },
+    "Bristol Myers Squibb": {
+      "brand_id": "bristol-myers-squibb-99f9ebbe",
+      "logo": "./assets/company-logos/logo-b8d730b1319fce871edd.webp"
     },
     "Broadcom": {
       "brand_id": "broadcom-373ac021",
@@ -1307,6 +1359,10 @@
     "By Light Professional IT Services LLC": {
       "brand_id": "by-light-professional-it-services-llc-936aa328",
       "logo": "./assets/company-logos/logo-17356b39ac441dcad7e1.webp"
+    },
+    "C-Serv": {
+      "brand_id": "c-serv-a9ccb2d1",
+      "logo": "./assets/company-logos/logo-7609253b8420292afb0d.webp"
     },
     "C.H. Robinson": {
       "brand_id": "c-h-robinson-46c2fbc2",
@@ -1376,6 +1432,10 @@
       "brand_id": "cpi-security-67766928",
       "logo": "./assets/company-logos/logo-7ca8707599e7addaec20.webp"
     },
+    "CRG Defense": {
+      "brand_id": "crg-defense-43c3a195",
+      "logo": "./assets/company-logos/logo-c5a720e92ba0247ce151.webp"
+    },
     "CScale": {
       "brand_id": "cscale-7b9b33ca",
       "logo": "./assets/company-logos/logo-1f7fd171eda56c2bcb9e.webp"
@@ -1387,10 +1447,6 @@
     "CWILL": {
       "brand_id": "cwill-3e28594c",
       "logo": "./assets/company-logos/logo-5437c8d24777db86e3d3.webp"
-    },
-    "Cadence": {
-      "brand_id": "cadence-4f6b9e1c",
-      "logo": "./assets/company-logos/logo-82b6bc9fdda9a9172f71.webp"
     },
     "Cadwell Industries, Inc.": {
       "brand_id": "cadwell-industries-inc-ea37a2ea",
@@ -1464,6 +1520,10 @@
       "brand_id": "capital-one-67b51232",
       "logo": "./assets/company-logos/logo-2f818716ac208d00cf77.webp"
     },
+    "Capital Technology Group": {
+      "brand_id": "capital-technology-group-1b1a24a8",
+      "logo": "./assets/company-logos/logo-463381a0e67bef25aa61.webp"
+    },
     "Capitalize": {
       "brand_id": "capitalize-3e94d01a",
       "logo": "./assets/company-logos/logo-ffcc086c6541036839ec.webp"
@@ -1483,10 +1543,6 @@
     "Cardata": {
       "brand_id": "cardata-76df0c42",
       "logo": "./assets/company-logos/logo-909fc788233ddb6d4383.webp"
-    },
-    "Cardinal Health": {
-      "brand_id": "cardinal-health-b275ebb5",
-      "logo": "./assets/company-logos/logo-2bef3a6e78cd16a8a641.webp"
     },
     "Care Access": {
       "brand_id": "care-access-499f4a22",
@@ -1560,9 +1616,17 @@
       "brand_id": "caterpillar-baffdf37",
       "logo": "./assets/company-logos/logo-466c824218c54aa17c9e.webp"
     },
+    "Celonis": {
+      "brand_id": "celonis-a58782fb",
+      "logo": "./assets/company-logos/logo-bfc6ab698b78cd5c88d8.webp"
+    },
     "Center for Responsible Lending": {
       "brand_id": "center-for-responsible-lending-651bb12a",
       "logo": "./assets/company-logos/logo-d9d1965bef82e02472b5.webp"
+    },
+    "Centric Software": {
+      "brand_id": "centric-software-94c6ddf0",
+      "logo": "./assets/company-logos/logo-e23a601d8c9568b669bd.webp"
     },
     "Centuria": {
       "brand_id": "centuria-0c918e27",
@@ -1652,6 +1716,10 @@
       "brand_id": "chickasaw-nation-industries-inc-8ed3c839",
       "logo": "./assets/company-logos/logo-8d9ae0678abe0a37f04a.webp"
     },
+    "Chief": {
+      "brand_id": "chief-9285827b",
+      "logo": "./assets/company-logos/logo-93f002da63841dd60243.webp"
+    },
     "Chime": {
       "brand_id": "chime-41a68bae",
       "logo": "./assets/company-logos/logo-3650e258de40057561b1.webp"
@@ -1691,6 +1759,10 @@
     "City and County of San Francisco": {
       "brand_id": "city-and-county-of-san-francisco-4af85258",
       "logo": "./assets/company-logos/logo-ca2c563153ababf2c38e.webp"
+    },
+    "City of Charlotte": {
+      "brand_id": "city-of-charlotte-8881cbfa",
+      "logo": "./assets/company-logos/logo-cabd0f61545a5d071b21.webp"
     },
     "City of New York": {
       "brand_id": "city-of-new-york-5e964c9a",
@@ -1739,6 +1811,10 @@
     "ClearEdge": {
       "brand_id": "clearedge-4d71c249",
       "logo": "./assets/company-logos/logo-0f7e91181467dc60bded.webp"
+    },
+    "Clearwater Analytics": {
+      "brand_id": "clearwater-analytics-7dec113e",
+      "logo": "./assets/company-logos/logo-490097ab6ef54cc51689.webp"
     },
     "Cleerly": {
       "brand_id": "cleerly-da95d1b1",
@@ -1892,6 +1968,10 @@
       "brand_id": "concurrence-40fe9426",
       "logo": "./assets/company-logos/logo-8cf7e6fa0a174430f749.webp"
     },
+    "ConductorAI": {
+      "brand_id": "conductorai-8fbba76e",
+      "logo": "./assets/company-logos/logo-075f83ae0f3b7900004c.webp"
+    },
     "Condé Nast": {
       "brand_id": "conde-nast-b6b4b3b2",
       "logo": "./assets/company-logos/logo-1bc068d8b22fe3e7e13f.webp"
@@ -1907,6 +1987,10 @@
     "ConsumerAffairs": {
       "brand_id": "consumeraffairs-d3cd6bf6",
       "logo": "./assets/company-logos/logo-0b39a6c3e12002a1ec32.webp"
+    },
+    "Continental": {
+      "brand_id": "continental-ad21acb8",
+      "logo": "./assets/company-logos/logo-b491c94bca4d5cb186c6.webp"
     },
     "Continental Group Sector": {
       "brand_id": "continental-group-sector-99b1cf32",
@@ -1935,6 +2019,10 @@
     "Cook Systems": {
       "brand_id": "cook-systems-e5db7fcb",
       "logo": "./assets/company-logos/logo-4be413a92b88a3d59563.webp"
+    },
+    "Cooper": {
+      "brand_id": "cooper-7781113a",
+      "logo": "./assets/company-logos/logo-c5f4c71da9b5e78425a5.webp"
     },
     "Cooper AI": {
       "brand_id": "cooper-ai-0bd5488d",
@@ -1976,6 +2064,10 @@
       "brand_id": "coupang-5b8c59f6",
       "logo": "./assets/company-logos/logo-3c2e1123e41e265e67f9.webp"
     },
+    "Coursera": {
+      "brand_id": "coursera-b48c9328",
+      "logo": "./assets/company-logos/logo-2867af1c10f8a3b2af47.webp"
+    },
     "CourtAvenue": {
       "brand_id": "courtavenue-4b4dbf8d",
       "logo": "./assets/company-logos/logo-b2f6211bd42221575805.webp"
@@ -1992,13 +2084,9 @@
       "brand_id": "cowboy-space-corp-75893015",
       "logo": "./assets/company-logos/logo-ae01bc6c90f8ee893930.webp"
     },
-    "Cox Automotive": {
-      "brand_id": "cox-automotive-0e06786e",
-      "logo": "./assets/company-logos/logo-686a9a095a80f489cc68.webp"
-    },
-    "Cox Enterprises": {
-      "brand_id": "cox-enterprises-e7ad9853",
-      "logo": "./assets/company-logos/logo-686a9a095a80f489cc68.webp"
+    "Craft Education": {
+      "brand_id": "craft-education-3663e227",
+      "logo": "./assets/company-logos/logo-d689f399512735de5697.webp"
     },
     "Crane Aerospace & Electronics": {
       "brand_id": "crane-aerospace-electronics-ee3914bc",
@@ -2031,6 +2119,14 @@
     "Critical Energy": {
       "brand_id": "critical-energy-b3f42760",
       "logo": "./assets/company-logos/logo-a86b1dc47fe8619935a8.webp"
+    },
+    "Crosby": {
+      "brand_id": "crosby-5712da3f",
+      "logo": "./assets/company-logos/logo-6a77a9d1772c227ead73.webp"
+    },
+    "CrowdStrike": {
+      "brand_id": "crowdstrike-101958da",
+      "logo": "./assets/company-logos/logo-c6b8e627406f3e66a44d.webp"
     },
     "Crown Innovations": {
       "brand_id": "crown-innovations-c6ae42c6",
@@ -2071,10 +2167,6 @@
     "Current": {
       "brand_id": "current-97b05602",
       "logo": "./assets/company-logos/logo-236da00fa5243a46e82d.webp"
-    },
-    "Curriculum Associates": {
-      "brand_id": "curriculum-associates-73115b90",
-      "logo": "./assets/company-logos/logo-d6415c79ef2ef8f107c8.webp"
     },
     "CuspAI": {
       "brand_id": "cuspai-3bc9f780",
@@ -2124,6 +2216,10 @@
       "brand_id": "doss-ef4f4a9e",
       "logo": "./assets/company-logos/logo-f2801a58141a4c73b2a1.webp"
     },
+    "DPR": {
+      "brand_id": "dpr-8da96dca",
+      "logo": "./assets/company-logos/logo-7620aa49e421f10a77eb.webp"
+    },
     "DTCC": {
       "brand_id": "dtcc-94705f9b",
       "logo": "./assets/company-logos/logo-872cc99adc61caa1bcc5.webp"
@@ -2171,6 +2267,10 @@
     "Datadog": {
       "brand_id": "datadog-4d8bd97f",
       "logo": "./assets/company-logos/logo-9e39606f974d8b354d28.webp"
+    },
+    "Dataiku": {
+      "brand_id": "dataiku-153e0958",
+      "logo": "./assets/company-logos/logo-764535cf34924af1f334.webp"
     },
     "DatalogyAI": {
       "brand_id": "datalogyai-d656e251",
@@ -2260,6 +2360,10 @@
       "brand_id": "delta-capita-8c879503",
       "logo": "./assets/company-logos/logo-333c845392e06611e536.webp"
     },
+    "Delta Faucet Company": {
+      "brand_id": "delta-faucet-company-c0d38e4a",
+      "logo": "./assets/company-logos/logo-b770bf5e411a373c5cfe.webp"
+    },
     "Delta Solutions & Strategies": {
       "brand_id": "delta-solutions-strategies-97bc2ce9",
       "logo": "./assets/company-logos/logo-c5a5008b95b55d13fa6e.webp"
@@ -2320,6 +2424,10 @@
       "brand_id": "dimensional-16188fca",
       "logo": "./assets/company-logos/logo-2e533bda2b976419b2a9.webp"
     },
+    "Dine Brands Global, Inc.": {
+      "brand_id": "dine-brands-global-inc-e7e2ff41",
+      "logo": "./assets/company-logos/logo-a9df67e8bba938f2ae9a.webp"
+    },
     "Direct Supply": {
       "brand_id": "direct-supply-0bad171d",
       "logo": "./assets/company-logos/logo-23bd45469c8f3a1f1fc2.webp"
@@ -2331,6 +2439,10 @@
     "Disher": {
       "brand_id": "disher-06af6f24",
       "logo": "./assets/company-logos/logo-042002cc70edeae382b9.webp"
+    },
+    "Distyl": {
+      "brand_id": "distyl-57421475",
+      "logo": "./assets/company-logos/logo-9f9f9e5b9de7978ce2f1.webp"
     },
     "Ditto": {
       "brand_id": "ditto-426bd089",
@@ -2379,14 +2491,6 @@
     "Dragos": {
       "brand_id": "dragos-8b60b1f8",
       "logo": "./assets/company-logos/logo-b6063dd67a8f6075f658.webp"
-    },
-    "Draper": {
-      "brand_id": "draper-e3d20cfb",
-      "logo": "./assets/company-logos/logo-38f2870034cccf269e3e.webp"
-    },
-    "DriveTime": {
-      "brand_id": "drivetime-09433b4a",
-      "logo": "./assets/company-logos/logo-58b604e655a423707918.webp"
     },
     "Dropbox": {
       "brand_id": "dropbox-75170593",
@@ -2480,10 +2584,6 @@
       "brand_id": "epic-insurance-brokers-consultants-9a97baef",
       "logo": "./assets/company-logos/logo-388033abd63327751db5.webp"
     },
-    "ERCOT": {
-      "brand_id": "ercot-c5db03c1",
-      "logo": "./assets/company-logos/logo-2f9ee57357e77357f4ec.webp"
-    },
     "ERG": {
       "brand_id": "erg-e9e029f4",
       "logo": "./assets/company-logos/logo-071e64bc9e3758d6dbfc.webp"
@@ -2548,10 +2648,6 @@
       "brand_id": "electra-be26ede0",
       "logo": "./assets/company-logos/logo-6f059458e52b0b0454d7.webp"
     },
-    "Electric Boat": {
-      "brand_id": "electric-boat-ceabf08d",
-      "logo": "./assets/company-logos/logo-7c80b977e8714652bcde.webp"
-    },
     "Element Six": {
       "brand_id": "element-six-9e218f52",
       "logo": "./assets/company-logos/logo-e5fbf83f4034cff2f636.webp"
@@ -2559,6 +2655,10 @@
     "EliseAI": {
       "brand_id": "eliseai-7f4fdb8e",
       "logo": "./assets/company-logos/logo-4d5f2ac6078d53668558.webp"
+    },
+    "Elite Insurance Partners": {
+      "brand_id": "elite-insurance-partners-df12ba3f",
+      "logo": "./assets/company-logos/logo-d7043e59ffab730bffbf.webp"
     },
     "EliteBrain": {
       "brand_id": "elitebrain-4c74768a",
@@ -2648,13 +2748,13 @@
       "brand_id": "epirus-f7d76707",
       "logo": "./assets/company-logos/logo-96499cdd4538b9e7d1db.webp"
     },
+    "Eppr.Fa.Us2.Oraclecloud.Com": {
+      "brand_id": "eppr-fa-us2-oraclecloud-com-55cac993",
+      "logo": "./assets/company-logos/logo-212bc3ddc5368976e378.webp"
+    },
     "Equifax": {
       "brand_id": "equifax-7953047b",
       "logo": "./assets/company-logos/logo-65d4e0df8feb22e8e3dc.webp"
-    },
-    "Equinix": {
-      "brand_id": "equinix-a7c0e2de",
-      "logo": "./assets/company-logos/logo-7195fe1bcec0abed2ca6.webp"
     },
     "Equinox": {
       "brand_id": "equinox-064a5d42",
@@ -2691,6 +2791,10 @@
     "Ethos": {
       "brand_id": "ethos-95175e23",
       "logo": "./assets/company-logos/logo-0fc53fa5c995bae11ff1.webp"
+    },
+    "Etsy": {
+      "brand_id": "etsy-dfbf85cc",
+      "logo": "./assets/company-logos/logo-2c16795eed7fe40e71a5.webp"
     },
     "Eulerity": {
       "brand_id": "eulerity-8ce21011",
@@ -2764,6 +2868,10 @@
       "brand_id": "exponent-27189634",
       "logo": "./assets/company-logos/logo-28dd802b4771ed4e0c42.webp"
     },
+    "F2": {
+      "brand_id": "f2-e4ab4e3b",
+      "logo": "./assets/company-logos/logo-06cb1cea1cabc9a1f0ef.webp"
+    },
     "FGS Global": {
       "brand_id": "fgs-global-d2b5be57",
       "logo": "./assets/company-logos/logo-12f6643a175fa644ed97.webp"
@@ -2772,17 +2880,13 @@
       "brand_id": "fico-be37bbf0",
       "logo": "./assets/company-logos/logo-9dd3de7c87834f557298.webp"
     },
-    "FINRA": {
-      "brand_id": "finra-71cf6caf",
-      "logo": "./assets/company-logos/logo-d41270013d98edbe768f.webp"
-    },
-    "FIS": {
-      "brand_id": "fis-34d1d26f",
-      "logo": "./assets/company-logos/logo-b8c3fb4fc45c585ffc7c.webp"
-    },
     "FNB Corporation": {
       "brand_id": "fnb-corporation-eb17072f",
       "logo": "./assets/company-logos/logo-fe875671c9406e57eb84.webp"
+    },
+    "Fa Elpm Saasfaprod1.Fa.Ocs.Oraclecloud.Com": {
+      "brand_id": "fa-elpm-saasfaprod1-fa-ocs-oraclecloud-com-d1dd52d2",
+      "logo": "./assets/company-logos/logo-a7098826a1f7ce5ad70f.webp"
     },
     "Fa Eqhn Saasfaprod1.Fa.Ocs.Oraclecloud.Com": {
       "brand_id": "fa-eqhn-saasfaprod1-fa-ocs-oraclecloud-com-1287d13c",
@@ -2799,6 +2903,10 @@
     "Fa Eups Saasfaprod1.Fa.Ocs.Oraclecloud.Com": {
       "brand_id": "fa-eups-saasfaprod1-fa-ocs-oraclecloud-com-07bf3692",
       "logo": "./assets/company-logos/logo-a84dbbe38e20db0f7208.webp"
+    },
+    "Fa Euwp Saasfaprod1.Fa.Ocs.Oraclecloud.Com": {
+      "brand_id": "fa-euwp-saasfaprod1-fa-ocs-oraclecloud-com-4979143e",
+      "logo": "./assets/company-logos/logo-eb9b5574d4c6becf076e.webp"
     },
     "Fa Ewjt Saasfaprod1.Fa.Ocs.Oraclecloud.Com": {
       "brand_id": "fa-ewjt-saasfaprod1-fa-ocs-oraclecloud-com-158be102",
@@ -2876,6 +2984,10 @@
       "brand_id": "fidelity-f611beab",
       "logo": "./assets/company-logos/logo-81cc82cbd874ad13331b.webp"
     },
+    "Field Nation": {
+      "brand_id": "field-nation-d5cbbdce",
+      "logo": "./assets/company-logos/logo-9fa9b94c030ada67a477.webp"
+    },
     "Fieldguide": {
       "brand_id": "fieldguide-233bad54",
       "logo": "./assets/company-logos/logo-27c5289d7cc948c36cc5.webp"
@@ -2952,6 +3064,10 @@
       "brand_id": "flexenergi-26d7e1e0",
       "logo": "./assets/company-logos/logo-c5a720e92ba0247ce151.webp"
     },
+    "Flexcompute Inc.": {
+      "brand_id": "flexcompute-inc-51b42e8c",
+      "logo": "./assets/company-logos/logo-b84b8c9eca3ed0888358.webp"
+    },
     "Flexport": {
       "brand_id": "flexport-24930441",
       "logo": "./assets/company-logos/logo-c1afab47184d83517aee.webp"
@@ -2972,10 +3088,6 @@
       "brand_id": "florence-healthcare-ceb64780",
       "logo": "./assets/company-logos/logo-733006e1259f2d64626d.webp"
     },
-    "Flowserve": {
-      "brand_id": "flowserve-1bfbf70d",
-      "logo": "./assets/company-logos/logo-c211f340ffb2f46663b9.webp"
-    },
     "Fluency": {
       "brand_id": "fluency-129df964",
       "logo": "./assets/company-logos/logo-149434974657c18fc9bf.webp"
@@ -2988,13 +3100,13 @@
       "brand_id": "focused-energy-472ef7a1",
       "logo": "./assets/company-logos/logo-ab363389aff8a343c4c7.webp"
     },
-    "Foley": {
-      "brand_id": "foley-3fb8889d",
-      "logo": "./assets/company-logos/logo-b57ff300bf7af34bb68c.webp"
-    },
     "Fooda": {
       "brand_id": "fooda-2ac96e55",
       "logo": "./assets/company-logos/logo-334d134e09811e8be995.webp"
+    },
+    "Foodsmart": {
+      "brand_id": "foodsmart-95e8d795",
+      "logo": "./assets/company-logos/logo-3fcf6c394c6d374db229.webp"
     },
     "Ford": {
       "brand_id": "ford-b2808c94",
@@ -3007,6 +3119,10 @@
     "Ford Motor Credit Company": {
       "brand_id": "ford-motor-credit-company-78cacb13",
       "logo": "./assets/company-logos/logo-82d948e4b3e335f35d7c.webp"
+    },
+    "Forgepoint": {
+      "brand_id": "forgepoint-4a098d88",
+      "logo": "./assets/company-logos/logo-c67ddf9840d32d771805.webp"
     },
     "Formal": {
       "brand_id": "formal-b92231fc",
@@ -3036,8 +3152,16 @@
       "brand_id": "fortrobotics-61b1d6cb",
       "logo": "./assets/company-logos/logo-2ad007101724dda9ae36.webp"
     },
+    "Forus": {
+      "brand_id": "forus-cb0268b0",
+      "logo": "./assets/company-logos/logo-fc9ecdf157341cbf4030.webp"
+    },
     "Forward": {
       "brand_id": "forward-9dc08e40",
+      "logo": "./assets/company-logos/logo-01c84c4563ba742634c0.webp"
+    },
+    "Forward Networks": {
+      "brand_id": "forward-networks-5c3e5fed",
       "logo": "./assets/company-logos/logo-01c84c4563ba742634c0.webp"
     },
     "Foth": {
@@ -3063,6 +3187,10 @@
     "Freshworks": {
       "brand_id": "freshworks-8ab95df6",
       "logo": "./assets/company-logos/logo-2f5fdd8f4ebfc40423fb.webp"
+    },
+    "Freudenberg": {
+      "brand_id": "freudenberg-f230324b",
+      "logo": "./assets/company-logos/logo-649f69e57bd76a8158c5.webp"
     },
     "Frontera": {
       "brand_id": "frontera-5d465347",
@@ -3100,13 +3228,17 @@
       "brand_id": "gdkn-e0dff4a5",
       "logo": "./assets/company-logos/logo-325b8be4e0e8aa88fac8.webp"
     },
-    "GEM Technologies": {
-      "brand_id": "gem-technologies-8f995503",
-      "logo": "./assets/company-logos/logo-c5a720e92ba0247ce151.webp"
+    "GE Vernova": {
+      "brand_id": "ge-vernova-be689f4e",
+      "logo": "./assets/company-logos/logo-d910c76d1473b3c64546.webp"
     },
     "GFT": {
       "brand_id": "gft-cb29d1ab",
       "logo": "./assets/company-logos/logo-ddb2faf40059c87c0f84.webp"
+    },
+    "GITAI": {
+      "brand_id": "gitai-ded799f2",
+      "logo": "./assets/company-logos/logo-d2416f8834ffd2e72b16.webp"
     },
     "GLS": {
       "brand_id": "gls-ca96bbe9",
@@ -3164,13 +3296,13 @@
       "brand_id": "generac-8b5b4f7c",
       "logo": "./assets/company-logos/logo-b1c416ec8fec9dbb7da0.webp"
     },
+    "General Dynamics": {
+      "brand_id": "general-dynamics-cd0bf628",
+      "logo": "./assets/company-logos/logo-7c80b977e8714652bcde.webp"
+    },
     "General Dynamics Electric Boat": {
       "brand_id": "general-dynamics-electric-boat-d1b7a013",
       "logo": "./assets/company-logos/logo-7c80b977e8714652bcde.webp"
-    },
-    "General Dynamics Information Technology": {
-      "brand_id": "general-dynamics-information-technology-e8cb20ab",
-      "logo": "./assets/company-logos/logo-d16ce387bfc37fc322ad.webp"
     },
     "General Medicine": {
       "brand_id": "general-medicine-caa1c648",
@@ -3188,6 +3320,10 @@
       "brand_id": "generalist-5f10df40",
       "logo": "./assets/company-logos/logo-ba3898b8c444bd800699.webp"
     },
+    "Genesis": {
+      "brand_id": "genesis-aeebad4a",
+      "logo": "./assets/company-logos/logo-6173f8ab5264e0d669f8.webp"
+    },
     "Genius AI": {
       "brand_id": "genius-ai-d4d611ce",
       "logo": "./assets/company-logos/logo-882f0048ec35cb3f978c.webp"
@@ -3196,9 +3332,13 @@
       "brand_id": "genius-sports-ae08129c",
       "logo": "./assets/company-logos/logo-1d65316bc7261e1fbffb.webp"
     },
-    "Genuine Parts Company": {
-      "brand_id": "genuine-parts-company-1619a572",
-      "logo": "./assets/company-logos/logo-c9b668e82edf4828b7e7.webp"
+    "Genova": {
+      "brand_id": "genova-75af2148",
+      "logo": "./assets/company-logos/logo-bcd1cf9f1817d930b561.webp"
+    },
+    "Geordie AI": {
+      "brand_id": "geordie-ai-871e6f4b",
+      "logo": "./assets/company-logos/logo-8a7666eb52eeb94456ca.webp"
     },
     "Geotab": {
       "brand_id": "geotab-d3e8a756",
@@ -3224,6 +3364,10 @@
       "brand_id": "glidewelldental-fc2c7989",
       "logo": "./assets/company-logos/logo-33f65353b26ebe7782ed.webp"
     },
+    "Glimpse": {
+      "brand_id": "glimpse-62c4ea25",
+      "logo": "./assets/company-logos/logo-6466bfda08e833f3e611.webp"
+    },
     "Global Healthcare Exchange": {
       "brand_id": "global-healthcare-exchange-ea48130f",
       "logo": "./assets/company-logos/logo-29142a82d3617d9e76f0.webp"
@@ -3231,18 +3375,6 @@
     "Global Strategy Group": {
       "brand_id": "global-strategy-group-de2fd479",
       "logo": "./assets/company-logos/logo-8485cf6c7ac427c2fcb4.webp"
-    },
-    "GlobalFoundries": {
-      "brand_id": "globalfoundries-47679f81",
-      "logo": "./assets/company-logos/logo-5475e4ebbb0c3601ad19.webp"
-    },
-    "Globus Medical": {
-      "brand_id": "globus-medical-4eda5fc6",
-      "logo": "./assets/company-logos/logo-c626ea5af56985ca745f.webp"
-    },
-    "GoDaddy": {
-      "brand_id": "godaddy-cfe79b27",
-      "logo": "./assets/company-logos/logo-9b3e3bd95318a7271b15.webp"
     },
     "GoFundMe": {
       "brand_id": "gofundme-675e2c43",
@@ -3288,9 +3420,9 @@
       "brand_id": "grail-3fe2c527",
       "logo": "./assets/company-logos/logo-073d8b4eabd812995aea.webp"
     },
-    "Granted": {
-      "brand_id": "granted-dd515d19",
-      "logo": "./assets/company-logos/logo-1ae54251f5b95ef89484.webp"
+    "Granica": {
+      "brand_id": "granica-bfcc0ff1",
+      "logo": "./assets/company-logos/logo-9074c175188f03fcfb9c.webp"
     },
     "Grantek": {
       "brand_id": "grantek-702846e5",
@@ -3307,6 +3439,10 @@
     "Grassroots Analytics": {
       "brand_id": "grassroots-analytics-9087cdc8",
       "logo": "./assets/company-logos/logo-61dee9cec876360ccb85.webp"
+    },
+    "Grassroots Carbon": {
+      "brand_id": "grassroots-carbon-1169a47c",
+      "logo": "./assets/company-logos/logo-037eb8ca75743172ca6f.webp"
     },
     "Gravity": {
       "brand_id": "gravity-d4e3fc7b",
@@ -3332,6 +3468,10 @@
       "brand_id": "greensky-48ea50d2",
       "logo": "./assets/company-logos/logo-f96ae6a3cc1e4b89c5a7.webp"
     },
+    "Greenlight": {
+      "brand_id": "greenlight-447d840c",
+      "logo": "./assets/company-logos/logo-6903723400c765f3fcc6.webp"
+    },
     "Greenpoint Technologies": {
       "brand_id": "greenpoint-technologies-f5311fae",
       "logo": "./assets/company-logos/logo-87e90aafc5783c45681e.webp"
@@ -3347,6 +3487,10 @@
     "Gsbsolutions1.Recruitee.Com": {
       "brand_id": "gsbsolutions1-recruitee-com-61c8c576",
       "logo": "./assets/company-logos/logo-058451dfce2b421b7617.webp"
+    },
+    "Guidehealth": {
+      "brand_id": "guidehealth-ad345497",
+      "logo": "./assets/company-logos/logo-232eae5c6ed1672a4ae6.webp"
     },
     "Gurobi Optimization": {
       "brand_id": "gurobi-optimization-56b6f3d6",
@@ -3376,6 +3520,10 @@
       "brand_id": "hrl-laboratories-6b1f88f9",
       "logo": "./assets/company-logos/logo-1138fe859b1509cc5d5a.webp"
     },
+    "HSI": {
+      "brand_id": "hsi-a8101bbb",
+      "logo": "./assets/company-logos/logo-d3da81ffe34ee0c00c0a.webp"
+    },
     "HUD": {
       "brand_id": "hud-78cf4842",
       "logo": "./assets/company-logos/logo-dcd4cd4db4ba07cdd9bc.webp"
@@ -3403,6 +3551,14 @@
     "Halo Industries, Inc.": {
       "brand_id": "halo-industries-inc-c17af3e8",
       "logo": "./assets/company-logos/logo-2717e236b5afaf74bc60.webp"
+    },
+    "Handoff": {
+      "brand_id": "handoff-249215fe",
+      "logo": "./assets/company-logos/logo-5178940c2abd2c7455a0.webp"
+    },
+    "Handshake": {
+      "brand_id": "handshake-dfff30d1",
+      "logo": "./assets/company-logos/logo-b5426e44f2d7ae02913a.webp"
     },
     "Harbinger": {
       "brand_id": "harbinger-fc6ef38e",
@@ -3436,6 +3592,10 @@
       "brand_id": "havocai-e3b4ff1c",
       "logo": "./assets/company-logos/logo-e3a578ba06b838ad0bd4.webp"
     },
+    "Hayden AI Technologies, Inc.": {
+      "brand_id": "hayden-ai-technologies-inc-8c81d125",
+      "logo": "./assets/company-logos/logo-2329971506f54ad02a24.webp"
+    },
     "Hdox": {
       "brand_id": "hdox-837fed56",
       "logo": "./assets/company-logos/logo-0733362e4b6c9bd0b230.webp"
@@ -3455,6 +3615,10 @@
     "HelloFresh": {
       "brand_id": "hellofresh-3537165c",
       "logo": "./assets/company-logos/logo-ca485e53ef5f25093968.webp"
+    },
+    "Hermeus": {
+      "brand_id": "hermeus-e2a0ae01",
+      "logo": "./assets/company-logos/logo-1a5c7830254209456411.webp"
     },
     "Hertz": {
       "brand_id": "hertz-e333c47e",
@@ -3480,6 +3644,10 @@
       "brand_id": "highlevel-d79059c6",
       "logo": "./assets/company-logos/logo-b3dd69790728419eb073.webp"
     },
+    "Highland Electric Fleets": {
+      "brand_id": "highland-electric-fleets-a97f1457",
+      "logo": "./assets/company-logos/logo-988e3d89533d0ca109cb.webp"
+    },
     "Highnote": {
       "brand_id": "highnote-29534c66",
       "logo": "./assets/company-logos/logo-24bdb05df99d2d570f2e.webp"
@@ -3491,6 +3659,10 @@
     "Hims & Hers": {
       "brand_id": "hims-hers-9f082fa3",
       "logo": "./assets/company-logos/logo-33c44e11776e9417c472.webp"
+    },
+    "Hinge": {
+      "brand_id": "hinge-7706c3c9",
+      "logo": "./assets/company-logos/logo-36a32852b39806a0588a.webp"
     },
     "Hinge Health": {
       "brand_id": "hinge-health-96d8a228",
@@ -3508,9 +3680,21 @@
       "brand_id": "hoar-cc1ebb55",
       "logo": "./assets/company-logos/logo-a9c2c2dba39e7da8f223.webp"
     },
+    "Holland America Line": {
+      "brand_id": "holland-america-line-cdd84762",
+      "logo": "./assets/company-logos/logo-5fe63bda6b94baf0a572.webp"
+    },
+    "HomeVision": {
+      "brand_id": "homevision-0a4d3b9d",
+      "logo": "./assets/company-logos/logo-d0162655474cf20e6cd8.webp"
+    },
     "Homebound": {
       "brand_id": "homebound-d27db28d",
       "logo": "./assets/company-logos/logo-b5531c40795646cc4ad2.webp"
+    },
+    "Honeywell": {
+      "brand_id": "honeywell-59c1de07",
+      "logo": "./assets/company-logos/logo-b64f9d016387be03e68f.webp"
     },
     "Honeywell Aerospace": {
       "brand_id": "honeywell-aerospace-99f0f573",
@@ -3532,6 +3716,10 @@
       "brand_id": "horizon3-ai-b56af5d5",
       "logo": "./assets/company-logos/logo-8f37d6dcbf154f1adf60.webp"
     },
+    "Hospitable": {
+      "brand_id": "hospitable-1552f59d",
+      "logo": "./assets/company-logos/logo-6e93ac36d26f5acc7916.webp"
+    },
     "Hotplate": {
       "brand_id": "hotplate-bb8cb54c",
       "logo": "./assets/company-logos/logo-2fe0860f586b0adc7b68.webp"
@@ -3551,6 +3739,10 @@
     "HuberSuhnerAG": {
       "brand_id": "hubersuhnerag-465c909f",
       "logo": "./assets/company-logos/logo-525fe64df955ddf63560.webp"
+    },
+    "Hudson Manpower": {
+      "brand_id": "hudson-manpower-3b678b13",
+      "logo": "./assets/company-logos/logo-fadfeea17b1465a0ada4.webp"
     },
     "Hudson River Trading": {
       "brand_id": "hudson-river-trading-5a1ad84a",
@@ -3572,9 +3764,17 @@
       "brand_id": "human-interest-5d5bb17c",
       "logo": "./assets/company-logos/logo-1e0ecbbf766b8015ae34.webp"
     },
+    "Humble Robotics": {
+      "brand_id": "humble-robotics-efb64d4f",
+      "logo": "./assets/company-logos/logo-196e1654be8d3ea35984.webp"
+    },
     "Huntington": {
       "brand_id": "huntington-c97202cf",
       "logo": "./assets/company-logos/logo-8243d6e55a375652768d.webp"
+    },
+    "Huzzle": {
+      "brand_id": "huzzle-d4ccd6ae",
+      "logo": "./assets/company-logos/logo-c5a720e92ba0247ce151.webp"
     },
     "Hyperbolic": {
       "brand_id": "hyperbolic-86c0ecb1",
@@ -3588,13 +3788,13 @@
       "brand_id": "hyperproof-bbdcd1c3",
       "logo": "./assets/company-logos/logo-dc2d1b7e1e2ed37d5395.webp"
     },
+    "Hyundai Translead": {
+      "brand_id": "hyundai-translead-799f6551",
+      "logo": "./assets/company-logos/logo-96605a035e173a2aff0b.webp"
+    },
     "I2X Technologies": {
       "brand_id": "i2x-technologies-b92a2744",
       "logo": "./assets/company-logos/logo-aed81d0beccea92fb5e4.webp"
-    },
-    "ICF": {
-      "brand_id": "icf-d210f3b9",
-      "logo": "./assets/company-logos/logo-867dab0c47539e689a66.webp"
     },
     "IDEXX": {
       "brand_id": "idexx-cf73ffdf",
@@ -3603,6 +3803,10 @@
     "IEX": {
       "brand_id": "iex-7bdc79a3",
       "logo": "./assets/company-logos/logo-3ada5b8a256772a61eb9.webp"
+    },
+    "IFRS Foundation": {
+      "brand_id": "ifrs-foundation-8606062c",
+      "logo": "./assets/company-logos/logo-5c881d014d60cb277dde.webp"
     },
     "IFS": {
       "brand_id": "ifs-45c8bee6",
@@ -3656,6 +3860,10 @@
       "brand_id": "illumio-31a2eaf7",
       "logo": "./assets/company-logos/logo-2ccba28ca542b922d84f.webp"
     },
+    "Impiricus": {
+      "brand_id": "impiricus-af18834d",
+      "logo": "./assets/company-logos/logo-ed938b9fb0265c674a5b.webp"
+    },
     "Imprint": {
       "brand_id": "imprint-e7444343",
       "logo": "./assets/company-logos/logo-be2df60b2bddadafb949.webp"
@@ -3667,6 +3875,10 @@
     "InMobi": {
       "brand_id": "inmobi-7f954e91",
       "logo": "./assets/company-logos/logo-4ffa9d83d632a4959797.webp"
+    },
+    "InStride": {
+      "brand_id": "instride-eed23997",
+      "logo": "./assets/company-logos/logo-9cc7e25ada8065ae8404.webp"
     },
     "Independence Pet Holdings": {
       "brand_id": "independence-pet-holdings-2bbe86b5",
@@ -3684,9 +3896,17 @@
       "brand_id": "informa-techtarget-85541e5b",
       "logo": "./assets/company-logos/logo-d263e3d4edf258f64b87.webp"
     },
+    "Inngest": {
+      "brand_id": "inngest-169a7349",
+      "logo": "./assets/company-logos/logo-5207f271ad0fde4cb0f8.webp"
+    },
     "Innovaccer": {
       "brand_id": "innovaccer-f1248ff0",
       "logo": "./assets/company-logos/logo-c5a720e92ba0247ce151.webp"
+    },
+    "Innovid": {
+      "brand_id": "innovid-049b6928",
+      "logo": "./assets/company-logos/logo-2b549c712c14b0433a65.webp"
     },
     "Insperity": {
       "brand_id": "insperity-03b4f15b",
@@ -3700,6 +3920,10 @@
       "brand_id": "instacart-5ba14c9c",
       "logo": "./assets/company-logos/logo-da82b192d17650dc447f.webp"
     },
+    "Institute of Foundation Models": {
+      "brand_id": "institute-of-foundation-models-87583e8d",
+      "logo": "./assets/company-logos/logo-17a31700a5afb2e07a82.webp"
+    },
     "Instructure": {
       "brand_id": "instructure-a89821a6",
       "logo": "./assets/company-logos/logo-be5a19c255697143405f.webp"
@@ -3707,10 +3931,6 @@
     "Integra": {
       "brand_id": "integra-660f5656",
       "logo": "./assets/company-logos/logo-ffae0547d451a6f73a93.webp"
-    },
-    "Integrated DNA Technologies": {
-      "brand_id": "integrated-dna-technologies-0cad7968",
-      "logo": "./assets/company-logos/logo-0428ead6d3dd7eefea54.webp"
     },
     "Integrated Dermatology": {
       "brand_id": "integrated-dermatology-6ac0f1c0",
@@ -3735,6 +3955,10 @@
     "Intercom": {
       "brand_id": "intercom-c47b618e",
       "logo": "./assets/company-logos/logo-b6096ef325534b5ab1df.webp"
+    },
+    "Internova Travel Group": {
+      "brand_id": "internova-travel-group-c93da50a",
+      "logo": "./assets/company-logos/logo-2a6ae48a123ebab03419.webp"
     },
     "Interra Health": {
       "brand_id": "interra-health-ce65c28a",
@@ -3768,10 +3992,6 @@
       "brand_id": "invesco-f4a027b5",
       "logo": "./assets/company-logos/logo-06bc392893bdb343bbbb.webp"
     },
-    "Invicti Security": {
-      "brand_id": "invicti-security-a41f7bce",
-      "logo": "./assets/company-logos/logo-085ce486043b6d7b3399.webp"
-    },
     "Invisible": {
       "brand_id": "invisible-b75af7ef",
       "logo": "./assets/company-logos/logo-2bcf3e2899c68a567129.webp"
@@ -3780,9 +4000,9 @@
       "brand_id": "ionq-ba3a47ae",
       "logo": "./assets/company-logos/logo-273a4024844feed74c75.webp"
     },
-    "Iowa State University": {
-      "brand_id": "iowa-state-university-6be66a5d",
-      "logo": "./assets/company-logos/logo-7620f6c4c30aa4d9fa51.webp"
+    "Iron EagleX": {
+      "brand_id": "iron-eaglex-c2ae146a",
+      "logo": "./assets/company-logos/logo-d16ce387bfc37fc322ad.webp"
     },
     "Ironsite": {
       "brand_id": "ironsite-3e5f70ab",
@@ -3796,9 +4016,9 @@
       "brand_id": "iterative-health-1c3bfdb6",
       "logo": "./assets/company-logos/logo-fe97a9d173496aab9884.webp"
     },
-    "Itron": {
-      "brand_id": "itron-6eade81e",
-      "logo": "./assets/company-logos/logo-325977c90a8525022bcf.webp"
+    "Itero Group": {
+      "brand_id": "itero-group-0da44a34",
+      "logo": "./assets/company-logos/logo-c7d08eb904dbbc1b4958.webp"
     },
     "Ivalua": {
       "brand_id": "ivalua-23aac676",
@@ -3868,10 +4088,6 @@
       "brand_id": "johnson-controls-905e3a41",
       "logo": "./assets/company-logos/logo-124bb956604b3307ec01.webp"
     },
-    "Johnson Electric": {
-      "brand_id": "johnson-electric-bd4c7ceb",
-      "logo": "./assets/company-logos/logo-14c2d4172b61c945f19e.webp"
-    },
     "Joyful Health": {
       "brand_id": "joyful-health-149a0f11",
       "logo": "./assets/company-logos/logo-5d6e6ebf79febb292073.webp"
@@ -3900,9 +4116,9 @@
       "brand_id": "kbr-642bfd27",
       "logo": "./assets/company-logos/logo-9c03fee22b288ad206f8.webp"
     },
-    "KIHOMAC": {
-      "brand_id": "kihomac-5ee203b4",
-      "logo": "./assets/company-logos/logo-79070723a17ec9f8a897.webp"
+    "KION Group": {
+      "brand_id": "kion-group-be82cba2",
+      "logo": "./assets/company-logos/logo-019084c01bc525cf007f.webp"
     },
     "KLA": {
       "brand_id": "kla-d59ffd35",
@@ -4044,10 +4260,6 @@
       "brand_id": "lgc-group-6389d79e",
       "logo": "./assets/company-logos/logo-939d93e0ea8fcfe3cc54.webp"
     },
-    "LHH": {
-      "brand_id": "lhh-6db07472",
-      "logo": "./assets/company-logos/logo-7a5f99499a0e1bb19ce0.webp"
-    },
     "LMI": {
       "brand_id": "lmi-99a2c2fe",
       "logo": "./assets/company-logos/logo-49685083c1b236ed875c.webp"
@@ -4056,9 +4268,9 @@
       "brand_id": "lpl-financial-fa7f4db3",
       "logo": "./assets/company-logos/logo-f927fdea289cfb7de3fb.webp"
     },
-    "LSEG": {
-      "brand_id": "lseg-9b66ebf8",
-      "logo": "./assets/company-logos/logo-94c3956d9f8427266ec9.webp"
+    "LV8D Solutions": {
+      "brand_id": "lv8d-solutions-d6c47fe4",
+      "logo": "./assets/company-logos/logo-79de8949084066124e6d.webp"
     },
     "Labcorp": {
       "brand_id": "labcorp-d42035d8",
@@ -4156,9 +4368,9 @@
       "brand_id": "lewis-brisbois-96b99343",
       "logo": "./assets/company-logos/logo-7c80b977e8714652bcde.webp"
     },
-    "LexisNexis Risk Solutions": {
-      "brand_id": "lexisnexis-risk-solutions-68651c67",
-      "logo": "./assets/company-logos/logo-b6e4334e2cd71e2321e5.webp"
+    "Lexington Medical": {
+      "brand_id": "lexington-medical-79961a36",
+      "logo": "./assets/company-logos/logo-2e175c7cb88f39ddbc48.webp"
     },
     "Leyton CognitX": {
       "brand_id": "leyton-cognitx-e2a8e5d2",
@@ -4176,10 +4388,6 @@
       "brand_id": "liftoff-dd05f523",
       "logo": "./assets/company-logos/logo-a32f7459844172a649d3.webp"
     },
-    "Light & Wonder": {
-      "brand_id": "light-wonder-03571cf3",
-      "logo": "./assets/company-logos/logo-b1b3efb9b02a2aadd910.webp"
-    },
     "Lightfield": {
       "brand_id": "lightfield-e2e2d8b1",
       "logo": "./assets/company-logos/logo-df293ccf3630cdb3b31d.webp"
@@ -4195,10 +4403,6 @@
     "Lilly": {
       "brand_id": "lilly-202bd009",
       "logo": "./assets/company-logos/logo-5b562018129a7a7994bc.webp"
-    },
-    "Lincoln Property Company": {
-      "brand_id": "lincoln-property-company-4746df73",
-      "logo": "./assets/company-logos/logo-feca11f387fa39693ebd.webp"
     },
     "Linero": {
       "brand_id": "linero-80fea81f",
@@ -4264,6 +4468,10 @@
       "brand_id": "lucid-motors-0f21fb95",
       "logo": "./assets/company-logos/logo-ed0ef39905344f285ba0.webp"
     },
+    "Lucid Software": {
+      "brand_id": "lucid-software-febc7b0a",
+      "logo": "./assets/company-logos/logo-5ca152ad18a4c753ca03.webp"
+    },
     "Lumafield": {
       "brand_id": "lumafield-18db7b58",
       "logo": "./assets/company-logos/logo-a3898133eeb2f2728ab3.webp"
@@ -4300,6 +4508,10 @@
       "brand_id": "lyric-acf660ae",
       "logo": "./assets/company-logos/logo-e10dfc0735f5c8cb47f0.webp"
     },
+    "M&T Bank": {
+      "brand_id": "m-t-bank-07aa95dc",
+      "logo": "./assets/company-logos/logo-23da58d024490e73c6fe.webp"
+    },
     "M2 Solutions": {
       "brand_id": "m2-solutions-2f6e6b01",
       "logo": "./assets/company-logos/logo-0482f8ac26fbd8a02ed8.webp"
@@ -4307,6 +4519,10 @@
     "M3": {
       "brand_id": "m3-153812ae",
       "logo": "./assets/company-logos/logo-03226aef18d3a9bff5bb.webp"
+    },
+    "MBA CSi": {
+      "brand_id": "mba-csi-893ace29",
+      "logo": "./assets/company-logos/logo-ede21ad71e1cd16ddd99.webp"
     },
     "MBZUAI": {
       "brand_id": "mbzuai-f4f39116",
@@ -4316,9 +4532,17 @@
       "brand_id": "medfar-03e2a1e8",
       "logo": "./assets/company-logos/logo-efe5706f0e2dc110c829.webp"
     },
+    "MGM Resorts": {
+      "brand_id": "mgm-resorts-13839604",
+      "logo": "./assets/company-logos/logo-aa37c1ef1bd1c1b3a28a.webp"
+    },
     "MISUMI Americas": {
       "brand_id": "misumi-americas-56581296",
       "logo": "./assets/company-logos/logo-0d8f3200aa450b3a4584.webp"
+    },
+    "MKS": {
+      "brand_id": "mks-f7ca345e",
+      "logo": "./assets/company-logos/logo-cd613b187319d1b7d810.webp"
     },
     "MKS2 Technologies": {
       "brand_id": "mks2-technologies-6390f18f",
@@ -4384,6 +4608,10 @@
       "brand_id": "manifold-bio-2e743c70",
       "logo": "./assets/company-logos/logo-ee6dcd06522312c60c9b.webp"
     },
+    "Mariana Minerals": {
+      "brand_id": "mariana-minerals-0b73dbab",
+      "logo": "./assets/company-logos/logo-817758c652f33fe489e3.webp"
+    },
     "Mark43": {
       "brand_id": "mark43-4fe4c10f",
       "logo": "./assets/company-logos/logo-e62ad0cc0e2fccc2d9f2.webp"
@@ -4392,9 +4620,13 @@
       "brand_id": "marmon-5053eb78",
       "logo": "./assets/company-logos/logo-b7de5a4b02f6679e82dd.webp"
     },
-    "Mars": {
-      "brand_id": "mars-d158be41",
+    "Mars, Incorporated": {
+      "brand_id": "mars-incorporated-0eaecb24",
       "logo": "./assets/company-logos/logo-e910751978869bd000f4.webp"
+    },
+    "Martinez Moore Engineers, LLC": {
+      "brand_id": "martinez-moore-engineers-llc-a759eed5",
+      "logo": "./assets/company-logos/logo-296380f26a46af6e7e86.webp"
     },
     "MatX": {
       "brand_id": "matx-3b335699",
@@ -4408,10 +4640,6 @@
       "brand_id": "mattel-dcfa08fc",
       "logo": "./assets/company-logos/logo-2190309af99e94bd68fc.webp"
     },
-    "Matternet": {
-      "brand_id": "matternet-28aff76e",
-      "logo": "./assets/company-logos/logo-b90d770ab41b85a66b42.webp"
-    },
     "Maven Clinic": {
       "brand_id": "maven-clinic-3d997d02",
       "logo": "./assets/company-logos/logo-f2d516723a3e46c3bc30.webp"
@@ -4424,21 +4652,25 @@
       "brand_id": "mayo-clinic-c4d6d9a6",
       "logo": "./assets/company-logos/logo-eb9b5574d4c6becf076e.webp"
     },
-    "McKesson": {
-      "brand_id": "mckesson-5ac20c74",
-      "logo": "./assets/company-logos/logo-603a57405517e49fc0ce.webp"
+    "McGough": {
+      "brand_id": "mcgough-e9961f3f",
+      "logo": "./assets/company-logos/logo-ee48895dd2f0c18ca704.webp"
     },
     "Mecka": {
       "brand_id": "mecka-538ae6dd",
       "logo": "./assets/company-logos/logo-8e95fe54f04e3c77e705.webp"
     },
-    "Medici Brands": {
-      "brand_id": "medici-brands-5e7efc0c",
-      "logo": "./assets/company-logos/logo-fc4f5a141e7e526a6f24.webp"
-    },
     "Medtronic": {
       "brand_id": "medtronic-ee0ca202",
       "logo": "./assets/company-logos/logo-c458beefaf0172dff080.webp"
+    },
+    "Meow": {
+      "brand_id": "meow-404cdd7b",
+      "logo": "./assets/company-logos/logo-6a9574bf698eb86f2086.webp"
+    },
+    "Merative": {
+      "brand_id": "merative-437c589f",
+      "logo": "./assets/company-logos/logo-ea9a2068fd9ce8143e1e.webp"
     },
     "Mercor": {
       "brand_id": "mercor-d3a05324",
@@ -4500,6 +4732,10 @@
       "brand_id": "metropolis-58c241f9",
       "logo": "./assets/company-logos/logo-f63b09728b9f9255bbd1.webp"
     },
+    "MiTek": {
+      "brand_id": "mitek-ff4bd7c0",
+      "logo": "./assets/company-logos/logo-26f9e63387c46d232102.webp"
+    },
     "MicroVision": {
       "brand_id": "microvision-f6d02b01",
       "logo": "./assets/company-logos/logo-757ccc24adf674edb3ee.webp"
@@ -4560,13 +4796,9 @@
       "brand_id": "mistral-92051019",
       "logo": "./assets/company-logos/logo-2bbc2338af6a056d28af.webp"
     },
-    "Mitek": {
-      "brand_id": "mitek-ff4bd7c0",
-      "logo": "./assets/company-logos/logo-26f9e63387c46d232102.webp"
-    },
-    "Mitsubishi UFJ Financial Group": {
-      "brand_id": "mitsubishi-ufj-financial-group-12e3d073",
-      "logo": "./assets/company-logos/logo-9e8b2ac2e052f37148b4.webp"
+    "Miter": {
+      "brand_id": "miter-e3baa3a2",
+      "logo": "./assets/company-logos/logo-414936363cb4fab5a6fe.webp"
     },
     "Mobi": {
       "brand_id": "mobi-ed523490",
@@ -4596,6 +4828,10 @@
       "brand_id": "mongodb-1cc9a79b",
       "logo": "./assets/company-logos/logo-bb107757f8d23bdb78cf.webp"
     },
+    "Monolithic Power Systems, Inc.": {
+      "brand_id": "monolithic-power-systems-inc-5e5c6160",
+      "logo": "./assets/company-logos/logo-86ff8e8a25cf31250433.webp"
+    },
     "Monster Energy": {
       "brand_id": "monster-energy-c7913325",
       "logo": "./assets/company-logos/logo-54d8bb6e73ea0408918d.webp"
@@ -4623,6 +4859,10 @@
     "Mozilla": {
       "brand_id": "mozilla-9b8f8a7d",
       "logo": "./assets/company-logos/logo-9eccefb66461f9605e15.webp"
+    },
+    "Mtsi Va": {
+      "brand_id": "mtsi-va-2e8d38d8",
+      "logo": "./assets/company-logos/logo-0ccfe7f01a61aefa927e.webp"
     },
     "Mudflap": {
       "brand_id": "mudflap-7da6d5bb",
@@ -4708,6 +4948,14 @@
       "brand_id": "national-guard-bureau-b81d9c35",
       "logo": "./assets/company-logos/logo-b41453c45b884b6c1f71.webp"
     },
+    "National Laboratory of the Rockies": {
+      "brand_id": "national-laboratory-of-the-rockies-f6c3b596",
+      "logo": "./assets/company-logos/logo-1222cf76604775dfcafb.webp"
+    },
+    "Nationwide Childrens": {
+      "brand_id": "nationwide-childrens-d26089d4",
+      "logo": "./assets/company-logos/logo-25d0f54bd118f602e4f6.webp"
+    },
     "Navan": {
       "brand_id": "navan-dfa118d3",
       "logo": "./assets/company-logos/logo-d33843f56a5d52cef0a9.webp"
@@ -4723,6 +4971,10 @@
     "Nebius": {
       "brand_id": "nebius-59719e65",
       "logo": "./assets/company-logos/logo-019cd6c2460741bb2abe.webp"
+    },
+    "Nebraska Department of Health and Human Services": {
+      "brand_id": "nebraska-department-of-health-and-human-services-089d6895",
+      "logo": "./assets/company-logos/logo-a47f51ce563ff64ff49a.webp"
     },
     "Neighbor": {
       "brand_id": "neighbor-c65f1ed1",
@@ -4743,6 +4995,10 @@
     "NetBox Labs": {
       "brand_id": "netbox-labs-aea16b8d",
       "logo": "./assets/company-logos/logo-8f9c673db69a61b05af0.webp"
+    },
+    "NetSage": {
+      "brand_id": "netsage-7f3741e7",
+      "logo": "./assets/company-logos/logo-b1fc5e0157368597d5bb.webp"
     },
     "Netflix": {
       "brand_id": "netflix-13ed0704",
@@ -4767,6 +5023,10 @@
     "Neurophos": {
       "brand_id": "neurophos-bac6d661",
       "logo": "./assets/company-logos/logo-0a94c00f7bd55508a049.webp"
+    },
+    "New Balance": {
+      "brand_id": "new-balance-296ba266",
+      "logo": "./assets/company-logos/logo-b7292c94c47715a95d12.webp"
     },
     "New Lantern": {
       "brand_id": "new-lantern-0532df9a",
@@ -4872,6 +5132,14 @@
       "brand_id": "normal-computing-a542ea2b",
       "logo": "./assets/company-logos/logo-b86450779594655491d4.webp"
     },
+    "North Carolina Department of Health and Human Services": {
+      "brand_id": "north-carolina-department-of-health-and-human-services-577e132e",
+      "logo": "./assets/company-logos/logo-ff6cc9d57e2641bd3d15.webp"
+    },
+    "North Carolina State Government": {
+      "brand_id": "north-carolina-state-government-30bbba60",
+      "logo": "./assets/company-logos/logo-ff6cc9d57e2641bd3d15.webp"
+    },
     "North Point Technology": {
       "brand_id": "north-point-technology-92a0c8a4",
       "logo": "./assets/company-logos/logo-88fbbe66ccec6ebbbdc1.webp"
@@ -4895,10 +5163,6 @@
     "Northwestern Medicine": {
       "brand_id": "northwestern-medicine-b951d0d3",
       "logo": "./assets/company-logos/logo-be96ffc19b3c79d133f1.webp"
-    },
-    "Northwestern Mutual": {
-      "brand_id": "northwestern-mutual-a27e0812",
-      "logo": "./assets/company-logos/logo-494bd1817b8a160014b7.webp"
     },
     "Northwood": {
       "brand_id": "northwood-f91d27dd",
@@ -5056,10 +5320,6 @@
       "brand_id": "oraclecloud-f36f2463",
       "logo": "./assets/company-logos/logo-cb1d062ac6f008e3ce50.webp"
     },
-    "Orb": {
-      "brand_id": "orb-8597d34c",
-      "logo": "./assets/company-logos/logo-0dae23f89b5b475431b0.webp"
-    },
     "Orchard": {
       "brand_id": "orchard-68566dc6",
       "logo": "./assets/company-logos/logo-17954dae383267530f7d.webp"
@@ -5083,6 +5343,10 @@
     "Osmo": {
       "brand_id": "osmo-5daf812b",
       "logo": "./assets/company-logos/logo-9faa8cde7e26ef410257.webp"
+    },
+    "OteemoInc": {
+      "brand_id": "oteemoinc-7e76412c",
+      "logo": "./assets/company-logos/logo-ba9f2d781172bd7bc661.webp"
     },
     "Oura": {
       "brand_id": "oura-1e161a85",
@@ -5132,9 +5396,17 @@
       "brand_id": "pacific-fusion-7994aafd",
       "logo": "./assets/company-logos/logo-bbb5a862e5bbe9f3bc0c.webp"
     },
+    "PacificSource": {
+      "brand_id": "pacificsource-a900ab78",
+      "logo": "./assets/company-logos/logo-beaf364f3cb56b404869.webp"
+    },
     "Palantir": {
       "brand_id": "palantir-c21b962e",
       "logo": "./assets/company-logos/logo-3ed5cbad848d58233ad0.webp"
+    },
+    "Panera Bread": {
+      "brand_id": "panera-bread-ba753f9d",
+      "logo": "./assets/company-logos/logo-1da953e7a238643191af.webp"
     },
     "Pangram Labs": {
       "brand_id": "pangram-labs-f8f20c50",
@@ -5175,6 +5447,10 @@
     "Parisi Labs, Inc.": {
       "brand_id": "parisi-labs-inc-f6c145e9",
       "logo": "./assets/company-logos/logo-78c05b403018cc9d21b6.webp"
+    },
+    "Pariveda": {
+      "brand_id": "pariveda-89d40576",
+      "logo": "./assets/company-logos/logo-773427550cefc9736d36.webp"
     },
     "Parspec": {
       "brand_id": "parspec-961b7668",
@@ -5248,6 +5524,10 @@
       "brand_id": "penumbra-696cc4f6",
       "logo": "./assets/company-logos/logo-1b8a138d924c62c886eb.webp"
     },
+    "People Culture Talent": {
+      "brand_id": "people-culture-talent-56fb80a5",
+      "logo": "./assets/company-logos/logo-5eb18bf1ad2d2338eb2e.webp"
+    },
     "Per Scholas": {
       "brand_id": "per-scholas-91a01c64",
       "logo": "./assets/company-logos/logo-94a5e2b52d38f7a7343c.webp"
@@ -5263,6 +5543,10 @@
     "Peri Technologies": {
       "brand_id": "peri-technologies-19dcf072",
       "logo": "./assets/company-logos/logo-edb38fbb6460c399624d.webp"
+    },
+    "Periodic Labs": {
+      "brand_id": "periodic-labs-14d43dfa",
+      "logo": "./assets/company-logos/logo-5a2f46eb20c2ab2f69fe.webp"
     },
     "PermitFlow": {
       "brand_id": "permitflow-4691b178",
@@ -5320,10 +5604,6 @@
       "brand_id": "pilotbase-c5c99d3c",
       "logo": "./assets/company-logos/logo-4e4e4f307fce97749655.webp"
     },
-    "Pima County": {
-      "brand_id": "pima-county-0d5fdb6c",
-      "logo": "./assets/company-logos/logo-be7c1b20211da0286753.webp"
-    },
     "Pindrop": {
       "brand_id": "pindrop-a1f7f0fa",
       "logo": "./assets/company-logos/logo-a0b31495fef0e3ba8314.webp"
@@ -5335,6 +5615,10 @@
     "Pinterest": {
       "brand_id": "pinterest-75348dc2",
       "logo": "./assets/company-logos/logo-f99ee1b509fa57cd2821.webp"
+    },
+    "Piper Sandler": {
+      "brand_id": "piper-sandler-babad0d6",
+      "logo": "./assets/company-logos/logo-b9a64ea26f062954a289.webp"
     },
     "Pivotal": {
       "brand_id": "pivotal-29e116cb",
@@ -5468,10 +5752,6 @@
       "brand_id": "procore-5696c9f4",
       "logo": "./assets/company-logos/logo-e462df941d9649a9d050.webp"
     },
-    "Proctor Loan Protector": {
-      "brand_id": "proctor-loan-protector-874d761c",
-      "logo": "./assets/company-logos/logo-51e7a961ed474a188a8e.webp"
-    },
     "Progress": {
       "brand_id": "progress-b5f90a96",
       "logo": "./assets/company-logos/logo-3826d07d52f55d02f970.webp"
@@ -5516,10 +5796,6 @@
       "brand_id": "prove-52dabec3",
       "logo": "./assets/company-logos/logo-55a0cb613eaf7c9849b2.webp"
     },
-    "Provectus": {
-      "brand_id": "provectus-87b2ec46",
-      "logo": "./assets/company-logos/logo-a782bdb2497c91314e0d.webp"
-    },
     "Providence": {
       "brand_id": "providence-bae3632f",
       "logo": "./assets/company-logos/logo-182f3dc8713cfd133ebd.webp"
@@ -5556,6 +5832,10 @@
       "brand_id": "qnity-a51adaca",
       "logo": "./assets/company-logos/logo-57d74c22ab5628c31e1d.webp"
     },
+    "Qode": {
+      "brand_id": "qode-41778ce8",
+      "logo": "./assets/company-logos/logo-0df23ec3431b8fd57279.webp"
+    },
     "QuEra": {
       "brand_id": "quera-69535515",
       "logo": "./assets/company-logos/logo-1dfb520b2d865c13d6bf.webp"
@@ -5575,10 +5855,6 @@
     "Qualified Health": {
       "brand_id": "qualified-health-4b5d5384",
       "logo": "./assets/company-logos/logo-93ca611aad03145f50c9.webp"
-    },
-    "Qualys": {
-      "brand_id": "qualys-5cc935b4",
-      "logo": "./assets/company-logos/logo-700be51b248dd4a487d0.webp"
     },
     "Quantum Space": {
       "brand_id": "quantum-space-7796c53d",
@@ -5636,6 +5912,14 @@
       "brand_id": "rf-smart-3cc1b941",
       "logo": "./assets/company-logos/logo-1b9c96a89af43aadc5ce.webp"
     },
+    "RGA": {
+      "brand_id": "rga-346df894",
+      "logo": "./assets/company-logos/logo-2356e3f73505e5dbe531.webp"
+    },
+    "RTX": {
+      "brand_id": "rtx-8c6e8e8b",
+      "logo": "./assets/company-logos/logo-cf098435a873654aff3f.webp"
+    },
     "Rackner": {
       "brand_id": "rackner-da420bef",
       "logo": "./assets/company-logos/logo-aa6cea6166c063ae5412.webp"
@@ -5682,10 +5966,6 @@
     },
     "Raytheon": {
       "brand_id": "raytheon-b426df21",
-      "logo": "./assets/company-logos/logo-cf098435a873654aff3f.webp"
-    },
-    "Raytheon Company": {
-      "brand_id": "raytheon-company-a0198c01",
       "logo": "./assets/company-logos/logo-cf098435a873654aff3f.webp"
     },
     "Re:Build": {
@@ -5767,10 +6047,6 @@
     "Relae": {
       "brand_id": "relae-cf22aed4",
       "logo": "./assets/company-logos/logo-38c74e2649cb6f004249.webp"
-    },
-    "Relativity": {
-      "brand_id": "relativity-69bf3575",
-      "logo": "./assets/company-logos/logo-e05a364c2df8ca19cf5f.webp"
     },
     "Relativity Space": {
       "brand_id": "relativity-space-1fff08d6",
@@ -5900,13 +6176,13 @@
       "brand_id": "rocket-ems-cffe5ffc",
       "logo": "./assets/company-logos/logo-8b18c34684be3c3336b5.webp"
     },
+    "Rocket Money": {
+      "brand_id": "rocket-money-88d4c7d2",
+      "logo": "./assets/company-logos/logo-d413564f283857cd0e48.webp"
+    },
     "Rocket Science": {
       "brand_id": "rocket-science-f621eab9",
       "logo": "./assets/company-logos/logo-4ea02992d71984952127.webp"
-    },
-    "Rockstar": {
-      "brand_id": "rockstar-0f47dd87",
-      "logo": "./assets/company-logos/logo-c5a720e92ba0247ce151.webp"
     },
     "Rogo": {
       "brand_id": "rogo-ae497905",
@@ -5939,6 +6215,10 @@
     "Runpod": {
       "brand_id": "runpod-31d1b3d5",
       "logo": "./assets/company-logos/logo-b1d8333b07e3e29a92a7.webp"
+    },
+    "Runware": {
+      "brand_id": "runware-e470d891",
+      "logo": "./assets/company-logos/logo-c8379383ca7bd52e7315.webp"
     },
     "Rushdown Studios": {
       "brand_id": "rushdown-studios-24ef0b46",
@@ -6004,6 +6284,10 @@
       "brand_id": "sqli-41a91cc2",
       "logo": "./assets/company-logos/logo-8616d2eb27ff1fd05d08.webp"
     },
+    "SRC, Inc.": {
+      "brand_id": "src-inc-41d337e8",
+      "logo": "./assets/company-logos/logo-3826d07d52f55d02f970.webp"
+    },
     "SRI": {
       "brand_id": "sri-d5e96656",
       "logo": "./assets/company-logos/logo-619b26ecac7efdb5f6ca.webp"
@@ -6048,10 +6332,6 @@
       "brand_id": "sambanova-dfc0fdff",
       "logo": "./assets/company-logos/logo-9a636ded8c3fa19dab63.webp"
     },
-    "Samsara": {
-      "brand_id": "samsara-2b219c9d",
-      "logo": "./assets/company-logos/logo-b5b72989a916e7c3a3a3.webp"
-    },
     "Samsung Austin Semiconductor": {
       "brand_id": "samsung-austin-semiconductor-cb43dabb",
       "logo": "./assets/company-logos/logo-537ceb15bd8e90ad3934.webp"
@@ -6076,10 +6356,6 @@
       "brand_id": "san-francisco-compute-c9894180",
       "logo": "./assets/company-logos/logo-85f3fca61a3336cf1ffd.webp"
     },
-    "SanMar": {
-      "brand_id": "sanmar-d09b84f5",
-      "logo": "./assets/company-logos/logo-1f446c93bd85f1d008db.webp"
-    },
     "SanaCommerce": {
       "brand_id": "sanacommerce-875ea242",
       "logo": "./assets/company-logos/logo-7941848d4775c4362c37.webp"
@@ -6091,10 +6367,6 @@
     "SandboxAQ": {
       "brand_id": "sandboxaq-41a697bc",
       "logo": "./assets/company-logos/logo-0afabe6aa2e08ae6c30b.webp"
-    },
-    "Sanofi": {
-      "brand_id": "sanofi-9d44b649",
-      "logo": "./assets/company-logos/logo-b6c7dc6aba52892aab24.webp"
     },
     "Sapience AI": {
       "brand_id": "sapience-ai-9e5c414c",
@@ -6163,6 +6435,10 @@
     "Second Nature": {
       "brand_id": "second-nature-03f9d0d2",
       "logo": "./assets/company-logos/logo-73d593678149bf2edad9.webp"
+    },
+    "Seeq": {
+      "brand_id": "seeq-bfef92d9",
+      "logo": "./assets/company-logos/logo-4b1573e5d62db69ac891.webp"
     },
     "Self Financial": {
       "brand_id": "self-financial-686ab84c",
@@ -6236,10 +6512,6 @@
       "brand_id": "sigma-defense-bac0e124",
       "logo": "./assets/company-logos/logo-652800b5258e590368d1.webp"
     },
-    "Sigma Software": {
-      "brand_id": "sigma-software-4bbf6c16",
-      "logo": "./assets/company-logos/logo-d3f40de238c48e0bd86f.webp"
-    },
     "SignalFire": {
       "brand_id": "signalfire-13c8c20e",
       "logo": "./assets/company-logos/logo-68a3a00bc070b123e59c.webp"
@@ -6247,6 +6519,10 @@
     "Signet Jewelers": {
       "brand_id": "signet-jewelers-2ad77ce1",
       "logo": "./assets/company-logos/logo-7fbf9c4edb8fd49bf703.webp"
+    },
+    "Significance": {
+      "brand_id": "significance-8698fb89",
+      "logo": "./assets/company-logos/logo-cf723dbf8810aef7a8b5.webp"
     },
     "Signifyd": {
       "brand_id": "signifyd-1ad24b65",
@@ -6296,6 +6572,14 @@
       "brand_id": "slash-939d59d1",
       "logo": "./assets/company-logos/logo-013a58d4174b4f096207.webp"
     },
+    "Slide": {
+      "brand_id": "slide-b8a7e24e",
+      "logo": "./assets/company-logos/logo-e592af09b9e6f8f05910.webp"
+    },
+    "Smarsh": {
+      "brand_id": "smarsh-b2e537d1",
+      "logo": "./assets/company-logos/logo-23be6540cb619bf322f0.webp"
+    },
     "Smartsheet": {
       "brand_id": "smartsheet-6cf5e631",
       "logo": "./assets/company-logos/logo-8472fab5eafb483bbe52.webp"
@@ -6304,10 +6588,6 @@
       "brand_id": "smile-digital-health-c0fe718f",
       "logo": "./assets/company-logos/logo-c61beefc966e5159faf2.webp"
     },
-    "Smith+Nephew": {
-      "brand_id": "smith-nephew-fa28649f",
-      "logo": "./assets/company-logos/logo-ef2d9811fc48e46575cc.webp"
-    },
     "Smiths Detection": {
       "brand_id": "smiths-detection-97896896",
       "logo": "./assets/company-logos/logo-fc42ecc50ea274855684.webp"
@@ -6315,6 +6595,10 @@
     "Smiths Group": {
       "brand_id": "smiths-group-d30f113c",
       "logo": "./assets/company-logos/logo-023685fff607ff65c941.webp"
+    },
+    "Snap Inc.": {
+      "brand_id": "snap-inc-4ab76e85",
+      "logo": "./assets/company-logos/logo-0f99fc02d1b3f15482e4.webp"
     },
     "SoFi": {
       "brand_id": "sofi-bb3c8284",
@@ -6332,13 +6616,13 @@
       "brand_id": "solace-2d140b32",
       "logo": "./assets/company-logos/logo-0841671fedefb2637b7d.webp"
     },
-    "Solera": {
-      "brand_id": "solera-e9265c82",
-      "logo": "./assets/company-logos/logo-809362adc622144c8752.webp"
-    },
     "Solidigm": {
       "brand_id": "solidigm-cc9c19e9",
       "logo": "./assets/company-logos/logo-2be3817bee0e9360edd6.webp"
+    },
+    "Solve Intelligence": {
+      "brand_id": "solve-intelligence-10905d25",
+      "logo": "./assets/company-logos/logo-9600e51f6794109063a6.webp"
     },
     "Somana": {
       "brand_id": "somana-41dfb986",
@@ -6347,6 +6631,10 @@
     "Sonar": {
       "brand_id": "sonar-48ce1a75",
       "logo": "./assets/company-logos/logo-8256b3999dd290569078.webp"
+    },
+    "Sony Electronics Inc.": {
+      "brand_id": "sony-electronics-inc-2bf1d895",
+      "logo": "./assets/company-logos/logo-3c45e053ddb7ce5684f3.webp"
     },
     "Sony Music Entertainment": {
       "brand_id": "sony-music-entertainment-3628a38b",
@@ -6472,10 +6760,6 @@
       "brand_id": "starburst-93ff011b",
       "logo": "./assets/company-logos/logo-681459554726ca59fa15.webp"
     },
-    "Starr": {
-      "brand_id": "starr-557e4489",
-      "logo": "./assets/company-logos/logo-a0619dd337fdbee9c3d3.webp"
-    },
     "Stash": {
       "brand_id": "stash-2c70237f",
       "logo": "./assets/company-logos/logo-3c66330c80310f61effe.webp"
@@ -6572,9 +6856,17 @@
       "brand_id": "syncreon-consulting-81380b74",
       "logo": "./assets/company-logos/logo-5970508646f3b74fddfb.webp"
     },
+    "Synechron": {
+      "brand_id": "synechron-7104cf9f",
+      "logo": "./assets/company-logos/logo-9ade6626229763262c9b.webp"
+    },
     "Systems Engineering Solutions Corporation": {
       "brand_id": "systems-engineering-solutions-corporation-330f1552",
       "logo": "./assets/company-logos/logo-c5a720e92ba0247ce151.webp"
+    },
+    "T-Mobile": {
+      "brand_id": "t-mobile-3a6425e1",
+      "logo": "./assets/company-logos/logo-d819eb98ec83dbdf6c5a.webp"
     },
     "T-Rex Solutions": {
       "brand_id": "t-rex-solutions-bd4bb8ef",
@@ -6584,9 +6876,9 @@
       "brand_id": "t-rowe-price-63da0409",
       "logo": "./assets/company-logos/logo-8689baf0ad945264ff12.webp"
     },
-    "TD Bank": {
-      "brand_id": "td-bank-0555d709",
-      "logo": "./assets/company-logos/logo-3eed7e0383fac1675ac4.webp"
+    "T1 Energy": {
+      "brand_id": "t1-energy-6631c37d",
+      "logo": "./assets/company-logos/logo-74a490af3368a86d4975.webp"
     },
     "TKDA": {
       "brand_id": "tkda-d6e1b533",
@@ -6688,6 +6980,14 @@
       "brand_id": "tebra-7d63bd75",
       "logo": "./assets/company-logos/logo-83847efffc9e69d6b341.webp"
     },
+    "Technology Advancement Group": {
+      "brand_id": "technology-advancement-group-c471d577",
+      "logo": "./assets/company-logos/logo-ba30b464daf03e35b120.webp"
+    },
+    "Tekmetric": {
+      "brand_id": "tekmetric-6dd1548b",
+      "logo": "./assets/company-logos/logo-f519036155fddcc1cb0a.webp"
+    },
     "Teledyne FLIR": {
       "brand_id": "teledyne-flir-fe35da7d",
       "logo": "./assets/company-logos/logo-f85036014e7744a82d25.webp"
@@ -6699,6 +6999,10 @@
     "Temporal Technologies": {
       "brand_id": "temporal-technologies-f61a355f",
       "logo": "./assets/company-logos/logo-8b183e500bcd0b70a88c.webp"
+    },
+    "Tempus": {
+      "brand_id": "tempus-c0d409b6",
+      "logo": "./assets/company-logos/logo-1f77350cdda18bc3b20f.webp"
     },
     "Tenable": {
       "brand_id": "tenable-3464f13b",
@@ -6731,10 +7035,6 @@
     "TetraScience": {
       "brand_id": "tetrascience-b63430ee",
       "logo": "./assets/company-logos/logo-6e93ac36d26f5acc7916.webp"
-    },
-    "Texas A&M University-Central Texas": {
-      "brand_id": "texas-a-m-university-central-texas-e7b75422",
-      "logo": "./assets/company-logos/logo-3d596141c3bb2ada2a11.webp"
     },
     "Texas Instruments": {
       "brand_id": "texas-instruments-08bca3e5",
@@ -6776,6 +7076,10 @@
       "brand_id": "the-new-york-times-3365037c",
       "logo": "./assets/company-logos/logo-4e2930d2f6bb137c8607.webp"
     },
+    "The Options Clearing Corporation": {
+      "brand_id": "the-options-clearing-corporation-ec3958b5",
+      "logo": "./assets/company-logos/logo-2356d90327c860375b9e.webp"
+    },
     "The PAC Group": {
       "brand_id": "the-pac-group-fd3f38e0",
       "logo": "./assets/company-logos/logo-52d9cb96773e15b124a7.webp"
@@ -6812,6 +7116,10 @@
       "brand_id": "therapynotes-d9ee4a52",
       "logo": "./assets/company-logos/logo-3a0f6611cf616085db63.webp"
     },
+    "Thermo Fisher Scientific": {
+      "brand_id": "thermo-fisher-scientific-a7fc7daf",
+      "logo": "./assets/company-logos/logo-5f0f06c698cb0f63df32.webp"
+    },
     "Thorlabs": {
       "brand_id": "thorlabs-b7b1f33d",
       "logo": "./assets/company-logos/logo-c5a720e92ba0247ce151.webp"
@@ -6819,6 +7127,10 @@
     "Thornton Tomasetti": {
       "brand_id": "thornton-tomasetti-aadebc29",
       "logo": "./assets/company-logos/logo-6b2119ce46490b419635.webp"
+    },
+    "Thrive": {
+      "brand_id": "thrive-8365f863",
+      "logo": "./assets/company-logos/logo-6e93ac36d26f5acc7916.webp"
     },
     "Thumbtack": {
       "brand_id": "thumbtack-bd7ef19a",
@@ -6920,13 +7232,9 @@
       "brand_id": "trane-technologies-14977687",
       "logo": "./assets/company-logos/logo-03f3ba41fad49a467833.webp"
     },
-    "TransUnion": {
-      "brand_id": "transunion-abb9bdfb",
-      "logo": "./assets/company-logos/logo-8b3063f4790f8af6af54.webp"
-    },
-    "TransUnion LLC": {
-      "brand_id": "transunion-llc-92c821db",
-      "logo": "./assets/company-logos/logo-8b3063f4790f8af6af54.webp"
+    "Transamerica": {
+      "brand_id": "transamerica-c143a0eb",
+      "logo": "./assets/company-logos/logo-bcc45a75c1c1fb2c623a.webp"
     },
     "Trase": {
       "brand_id": "trase-19a5848a",
@@ -6936,17 +7244,9 @@
       "brand_id": "trellisware-technologies-1152dd02",
       "logo": "./assets/company-logos/logo-0ec414fcdee320f37552.webp"
     },
-    "Trend Micro": {
-      "brand_id": "trend-micro-f93c7a69",
-      "logo": "./assets/company-logos/logo-d1a34e475577e81f0d9e.webp"
-    },
     "Trener": {
       "brand_id": "trener-97909717",
       "logo": "./assets/company-logos/logo-f588184ceda511174e90.webp"
-    },
-    "Trexquant Investment": {
-      "brand_id": "trexquant-investment-7c8c1436",
-      "logo": "./assets/company-logos/logo-c5a720e92ba0247ce151.webp"
     },
     "TribalScale": {
       "brand_id": "tribalscale-8e2f5104",
@@ -7068,6 +7368,14 @@
       "brand_id": "ul-solutions-db215c9d",
       "logo": "./assets/company-logos/logo-a84dbbe38e20db0f7208.webp"
     },
+    "UMB": {
+      "brand_id": "umb-ca3f67cf",
+      "logo": "./assets/company-logos/logo-5aab8f520b3d607c2cab.webp"
+    },
+    "USAA": {
+      "brand_id": "usaa-ca6a7c40",
+      "logo": "./assets/company-logos/logo-5aaec173c2daa1bbc973.webp"
+    },
     "Uber": {
       "brand_id": "uber-74c860f6",
       "logo": "./assets/company-logos/logo-048543ae9887a1096809.webp"
@@ -7075,10 +7383,6 @@
     "UiPath": {
       "brand_id": "uipath-f19600b9",
       "logo": "./assets/company-logos/logo-46747743e838145e2b1f.webp"
-    },
-    "Uline": {
-      "brand_id": "uline-763ab84b",
-      "logo": "./assets/company-logos/logo-4860a7749a7ad8b25858.webp"
     },
     "UltraViolet Cyber": {
       "brand_id": "ultraviolet-cyber-e2c2ef32",
@@ -7100,8 +7404,8 @@
       "brand_id": "university-of-chicago-7d7f56dc",
       "logo": "./assets/company-logos/logo-30b2ebbd5636a841a949.webp"
     },
-    "University of Maryland, College Park": {
-      "brand_id": "university-of-maryland-college-park-bba15b69",
+    "University of Maryland": {
+      "brand_id": "university-of-maryland-13f7c73a",
       "logo": "./assets/company-logos/logo-1c6440c18e85b09cccce.webp"
     },
     "University of Washington": {
@@ -7136,14 +7440,6 @@
       "brand_id": "v4c-ai-085fa976",
       "logo": "./assets/company-logos/logo-c5a720e92ba0247ce151.webp"
     },
-    "VIAVI": {
-      "brand_id": "viavi-5101917b",
-      "logo": "./assets/company-logos/logo-c1e472fad7c9f3cc0d8d.webp"
-    },
-    "VIAVI Solutions": {
-      "brand_id": "viavi-solutions-43712282",
-      "logo": "./assets/company-logos/logo-c1e472fad7c9f3cc0d8d.webp"
-    },
     "Vailexa": {
       "brand_id": "vailexa-b7644fb7",
       "logo": "./assets/company-logos/logo-c2cd90749e9811b7b769.webp"
@@ -7152,17 +7448,9 @@
       "brand_id": "valar-atomics-b2781bb0",
       "logo": "./assets/company-logos/logo-de0e7ea1427430fc35b0.webp"
     },
-    "Valeo": {
-      "brand_id": "valeo-be5ef310",
-      "logo": "./assets/company-logos/logo-29a01dc1102cff6926bb.webp"
-    },
     "Valon": {
       "brand_id": "valon-aab373ba",
       "logo": "./assets/company-logos/logo-54aee2e286d956bb1908.webp"
-    },
-    "Valsoft Corporation": {
-      "brand_id": "valsoft-corporation-15c42709",
-      "logo": "./assets/company-logos/logo-c5a720e92ba0247ce151.webp"
     },
     "Vanderbilt University": {
       "brand_id": "vanderbilt-university-e897b676",
@@ -7284,14 +7572,6 @@
       "brand_id": "virtasant-teamtailor-com-06f0726c",
       "logo": "./assets/company-logos/logo-428a7ebd2a6f883dac56.webp"
     },
-    "Visa": {
-      "brand_id": "visa-e759968c",
-      "logo": "./assets/company-logos/logo-ad31c01f67048c37870a.webp"
-    },
-    "Vishay": {
-      "brand_id": "vishay-3c64fe4c",
-      "logo": "./assets/company-logos/logo-dfb5517c9d04446a86e2.webp"
-    },
     "Visionist": {
       "brand_id": "visionist-6140a0e2",
       "logo": "./assets/company-logos/logo-fd9104e00302a6640b47.webp"
@@ -7323,6 +7603,10 @@
     "WRITER": {
       "brand_id": "writer-b9300677",
       "logo": "./assets/company-logos/logo-709173cac2e3333002fe.webp"
+    },
+    "WSP": {
+      "brand_id": "wsp-e043763f",
+      "logo": "./assets/company-logos/logo-ad651e52f669a8c32ae2.webp"
     },
     "Waabi": {
       "brand_id": "waabi-d5e86e9c",
@@ -7428,10 +7712,6 @@
       "brand_id": "world-wildlife-fund-9ee0ea1d",
       "logo": "./assets/company-logos/logo-05a21bb4531a8de44d8e.webp"
     },
-    "Worth AI": {
-      "brand_id": "worth-ai-a8926105",
-      "logo": "./assets/company-logos/logo-7df0ae19fb9f9ef87103.webp"
-    },
     "Woven by Toyota": {
       "brand_id": "woven-by-toyota-b21ba2e0",
       "logo": "./assets/company-logos/logo-e9ecb5b3a05401367653.webp"
@@ -7455,6 +7735,14 @@
     "Xona": {
       "brand_id": "xona-9463cfb2",
       "logo": "./assets/company-logos/logo-dcfc33443f986fe430b0.webp"
+    },
+    "Xyant Technology": {
+      "brand_id": "xyant-technology-341fe717",
+      "logo": "./assets/company-logos/logo-3aa488406b14fe74c04f.webp"
+    },
+    "Yahoo": {
+      "brand_id": "yahoo-a7a4ded2",
+      "logo": "./assets/company-logos/logo-1e11aa0486c2c3c44eca.webp"
     },
     "Yext": {
       "brand_id": "yext-ad382073",
@@ -7480,10 +7768,6 @@
       "brand_id": "zifo-fb6a7653",
       "logo": "./assets/company-logos/logo-c5a720e92ba0247ce151.webp"
     },
-    "Zillow": {
-      "brand_id": "zillow-5a08fbb3",
-      "logo": "./assets/company-logos/logo-bb013e33c2af9d871d53.webp"
-    },
     "Zinnia": {
       "brand_id": "zinnia-71ae1fa7",
       "logo": "./assets/company-logos/logo-3445364bc4fff7103f8d.webp"
@@ -7491,10 +7775,6 @@
     "Zip": {
       "brand_id": "zip-4a70fe9a",
       "logo": "./assets/company-logos/logo-72b432f30162f99d7c63.webp"
-    },
-    "ZipLiens": {
-      "brand_id": "zipliens-6eb78c3c",
-      "logo": "./assets/company-logos/logo-a072f04300316752e712.webp"
     },
     "Zipdev": {
       "brand_id": "zipdev-62e53a2f",
@@ -7580,6 +7860,10 @@
       "brand_id": "isoftstone-b1787072",
       "logo": "./assets/company-logos/logo-3826d07d52f55d02f970.webp"
     },
+    "incident.io": {
+      "brand_id": "incident-io-70b93d36",
+      "logo": "./assets/company-logos/logo-a7e56ccaf94092021d35.webp"
+    },
     "interface.ai": {
       "brand_id": "interface-ai-abb76143",
       "logo": "./assets/company-logos/logo-799ed039d91e3e309aba.webp"
@@ -7625,6 +7909,6 @@
       "logo": "./assets/company-logos/logo-b5c14755afec05fb14b1.webp"
     }
   },
-  "generated_at": "2026-12-10T19:14:39.470583Z",
+  "generated_at": "2026-12-11T18:35:44.545811Z",
   "schema_version": "public-company-brands-v1"
 }
