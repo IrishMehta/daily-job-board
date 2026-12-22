@@ -1,8 +1,159 @@
 {
   "schema_version": "hiring-posts-public-v1",
-  "generated_at": "2026-12-22T04:59:44.610607Z",
+  "generated_at": "2026-12-22T20:35:26.215983Z",
   "retention_days": 14,
   "posts": [
+    {
+      "id": "7541022309323550720",
+      "linkedin_url": "https://www.linkedin.com/posts/shivani-yadav-2744b519b_hiring-aimldeveloper-generativeai-activity-7541022309323550720-_lm2",
+      "author_name": "Shivani Yadav",
+      "author_profile_url": "",
+      "published_at": "2026-12-22T06:10:23.961Z",
+      "summary": "Steves AI Lab is hiring an AI/ML Developer for an on-site role in Indore, with a focus on Generative AI, LLMs, and AI/ML model development.",
+      "post_type": "active_opening",
+      "poster_intent": "employer_hiring",
+      "target_role_match": "direct_target",
+      "poster_relationship": "hiring_manager",
+      "hiring_manager_name": "",
+      "contact_methods": [
+        "email"
+      ],
+      "role_families": [
+        "AI / Machine Learning"
+      ],
+      "roles": [
+        "AI/ML Developer"
+      ],
+      "company": "Steves AI Lab",
+      "locations": [
+        "Indore"
+      ],
+      "work_arrangement": "On-site",
+      "application_links": [],
+      "source_quality": "full_post"
+    },
+    {
+      "id": "7541022213811056640",
+      "linkedin_url": "https://www.linkedin.com/posts/hrdiksha_hiring-dubaijobs-aiengineer-activity-7541022213811056640-3Eit",
+      "author_name": "Diksha Sharma",
+      "author_profile_url": "",
+      "published_at": "2026-12-22T06:10:01.189Z",
+      "summary": "A Lead AI Engineer role is open in Dubai, UAE, for a fintech position involving production AI/ML systems, LLMs, and RAG pipelines, with applications via email.",
+      "post_type": "active_opening",
+      "poster_intent": "recruiting_for_client",
+      "target_role_match": "direct_target",
+      "poster_relationship": "recruiter",
+      "hiring_manager_name": "",
+      "contact_methods": [
+        "email"
+      ],
+      "role_families": [
+        "AI / Machine Learning"
+      ],
+      "roles": [
+        "Lead AI Engineer"
+      ],
+      "company": "",
+      "locations": [
+        "Dubai, UAE"
+      ],
+      "work_arrangement": "On-site",
+      "application_links": [],
+      "source_quality": "full_post"
+    },
+    {
+      "id": "7540964267769020416",
+      "linkedin_url": "https://www.linkedin.com/posts/shivani-gupta-4b727b377_microsoft-hiring-2026-exciting-career-activity-7540964267769020416-ngPM",
+      "author_name": "Shivani Gupta",
+      "author_profile_url": "",
+      "published_at": "2026-12-22T02:19:45.775Z",
+      "summary": "Microsoft is hiring for various roles including Software Engineering, AI, and Cloud positions in Bengaluru, Hyderabad, Noida, Gurugram, and Mumbai, with on-site, hybrid, or remote options depending on the role.",
+      "post_type": "general_hiring",
+      "poster_intent": "sharing_opening",
+      "target_role_match": "mixed_with_target",
+      "poster_relationship": "aggregator",
+      "hiring_manager_name": "",
+      "contact_methods": [
+        "apply_link"
+      ],
+      "role_families": [
+        "AI / Machine Learning"
+      ],
+      "roles": [
+        "Software Engineering",
+        "AI",
+        "Cloud"
+      ],
+      "company": "Microsoft",
+      "locations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Noida",
+        "Gurugram",
+        "Mumbai"
+      ],
+      "work_arrangement": "Mixed",
+      "application_links": [],
+      "source_quality": "full_post"
+    },
+    {
+      "id": "7540919669709291520",
+      "linkedin_url": "https://www.linkedin.com/posts/junliu-ff_hiring-lyft-lyftgo-activity-7540919669709291520-YMUR",
+      "author_name": "Jun Liu, PhD",
+      "author_profile_url": "https://www.linkedin.com/in/junliu-ff",
+      "published_at": "2026-12-21T23:22:32.770Z",
+      "summary": "Lyft is hiring for its Science & Analytics team for Lyft Go, a new rider membership program, in San Francisco, New York, and Toronto.",
+      "post_type": "active_opening",
+      "poster_intent": "employer_hiring",
+      "target_role_match": "direct_target",
+      "poster_relationship": "hiring_manager",
+      "hiring_manager_name": "",
+      "contact_methods": [
+        "apply_link"
+      ],
+      "role_families": [
+        "Data Science"
+      ],
+      "roles": [
+        "Science & Analytics team"
+      ],
+      "company": "Lyft",
+      "locations": [
+        "San Francisco",
+        "New York",
+        "Toronto"
+      ],
+      "work_arrangement": "Unspecified",
+      "application_links": [],
+      "source_quality": "full_post"
+    },
+    {
+      "id": "7540893592496795648",
+      "linkedin_url": "https://www.linkedin.com/posts/michelle-dyjas-437a6226_hiring-ai-powerplatform-activity-7540893592496795648-ciQi",
+      "author_name": "Michelle Dyjas",
+      "author_profile_url": "",
+      "published_at": "2026-12-21T21:38:55.479Z",
+      "summary": "Manulife is hiring a People Services AI Solutions & Configuration Lead to build AI-powered solutions using Power Automate, Copilot Studio, and Power BI.",
+      "post_type": "active_opening",
+      "poster_intent": "employer_hiring",
+      "target_role_match": "direct_target",
+      "poster_relationship": "hiring_manager",
+      "hiring_manager_name": "",
+      "contact_methods": [
+        "unspecified"
+      ],
+      "role_families": [
+        "AI / Machine Learning"
+      ],
+      "roles": [
+        "People Services AI Solutions & Configuration Lead"
+      ],
+      "company": "Manulife",
+      "locations": [],
+      "work_arrangement": "Unspecified",
+      "application_links": [],
+      "source_quality": "full_post"
+    },
     {
       "id": "7540874249725517824",
       "linkedin_url": "https://www.linkedin.com/posts/dharmatejasamudrala_were-hiring-forward-factory-deployed-engineers-activity-7540874249725517824-rCOI",
@@ -331,7 +482,7 @@
       "linkedin_url": "https://www.linkedin.com/posts/shalini-r-423988251_hiring-aimlengineer-artificialintelligence-activity-7540631088889659392-wLIz",
       "author_name": "Shalini R",
       "author_profile_url": "",
-      "published_at": "2026-12-21T04:15:49.740Z",
+      "published_at": "2026-12-21T04:15:49.724Z",
       "summary": "StageX Space is hiring AI/ML Engineers for freshers in Bengaluru to work with machine learning models, datasets, and AI-based solutions.",
       "post_type": "active_opening",
       "poster_intent": "employer_hiring",
@@ -456,8 +607,8 @@
       "linkedin_url": "https://www.linkedin.com/posts/preetam-kumar-3399157_hiring-6g-5g-activity-7540398237745065984-7Je-",
       "author_name": "Preetam Kumar",
       "author_profile_url": "",
-      "published_at": "2026-12-20T12:50:33.686Z",
-      "summary": "IIT Patna is hiring Research Engineers, Junior Research Fellows, and a Research Intern for an AI/ML-based 6G research project with on-site roles in wireless communications and signal processing.",
+      "published_at": "2026-12-20T12:50:33.702Z",
+      "summary": "IIT Patna is hiring Research Engineers, Junior Research Fellows, and a Research Intern for an AI/ML-based 6G research project with a deadline of December 31, 2026.",
       "post_type": "active_opening",
       "poster_intent": "employer_hiring",
       "target_role_match": "direct_target",
@@ -475,10 +626,37 @@
         "Research Intern"
       ],
       "company": "IIT Patna",
-      "locations": [
-        "IIT Patna"
+      "locations": [],
+      "work_arrangement": "Unspecified",
+      "application_links": [],
+      "source_quality": "full_post"
+    },
+    {
+      "id": "7540391055364444160",
+      "linkedin_url": "https://www.linkedin.com/posts/cntxtai_hiring-activity-7540391055364444160-C0Yy",
+      "author_name": "CNTXT AI",
+      "author_profile_url": "",
+      "published_at": "2026-12-20T12:22:01.290Z",
+      "summary": "CNTXT AI is hiring a Data Engineer for a role in Abu Dhabi Emirate.",
+      "post_type": "active_opening",
+      "poster_intent": "company_hiring",
+      "target_role_match": "direct_target",
+      "poster_relationship": "unknown",
+      "hiring_manager_name": "",
+      "contact_methods": [
+        "unspecified"
       ],
-      "work_arrangement": "On-site",
+      "role_families": [
+        "Data Engineering"
+      ],
+      "roles": [
+        "Data Engineer"
+      ],
+      "company": "CNTXT AI",
+      "locations": [
+        "Abu Dhabi Emirate"
+      ],
+      "work_arrangement": "Unspecified",
       "application_links": [],
       "source_quality": "full_post"
     },
@@ -599,8 +777,8 @@
       "linkedin_url": "https://www.linkedin.com/posts/sab-ai-inc_hiring-ai-machinelearning-activity-7539840949804294144-5yMi",
       "author_name": "Sab.ai",
       "author_profile_url": "https://www.linkedin.com/company/sab-ai-inc",
-      "published_at": "2026-12-18T23:56:05.903Z",
-      "summary": "Sab.ai is hiring an AI Engineer for a remote role with a focus on building AI/ML-powered features and systems using LLMs and Python.",
+      "published_at": "2026-12-18T23:56:05.887Z",
+      "summary": "Sab.ai is hiring an AI Engineer for a remote role with a compensation of $8,000/month to design and build AI/ML-powered features, work with LLMs, and develop scalable production systems.",
       "post_type": "active_opening",
       "poster_intent": "employer_hiring",
       "target_role_match": "direct_target",
@@ -687,7 +865,7 @@
       "linkedin_url": "https://www.linkedin.com/posts/morganajarrett921_im-hiring-if-you-love-data-and-building-activity-7539742992019136512-0qtm",
       "author_name": "Morgan Jarrett",
       "author_profile_url": "https://www.linkedin.com/in/morganajarrett921",
-      "published_at": "2026-12-18T17:26:50.947Z",
+      "published_at": "2026-12-18T17:26:50.930Z",
       "summary": "Atlanta Dream WNBA is hiring a Senior Manager, Data & Analytics and a Data Analyst, with application links provided.",
       "post_type": "active_opening",
       "poster_intent": "employer_hiring",
@@ -920,6 +1098,35 @@
       "source_quality": "full_post"
     },
     {
+      "id": "7539544960702918656",
+      "linkedin_url": "https://www.linkedin.com/posts/merupatil_were-hiring-ai-engineering-solution-activity-7539544960702918656-P5tO",
+      "author_name": "Meru Patil",
+      "author_profile_url": "",
+      "published_at": "2026-12-18T04:19:56.603Z",
+      "summary": "HPE is hiring an AI Engineering – Solution Architect in Bangalore to build and scale AI-powered support solutions with expertise in AI, ML/DL, LLMs, and RAG.",
+      "post_type": "active_opening",
+      "poster_intent": "employer_hiring",
+      "target_role_match": "direct_target",
+      "poster_relationship": "hiring_manager",
+      "hiring_manager_name": "Rajesh Saranathan",
+      "contact_methods": [
+        "email"
+      ],
+      "role_families": [
+        "AI / Machine Learning"
+      ],
+      "roles": [
+        "AI Engineering – Solution Architect"
+      ],
+      "company": "HPE",
+      "locations": [
+        "Bangalore"
+      ],
+      "work_arrangement": "Unspecified",
+      "application_links": [],
+      "source_quality": "full_post"
+    },
+    {
       "id": "7539540743342780417",
       "linkedin_url": "https://www.linkedin.com/posts/rahul--kumar--_accenture-hiring-2026-data-analytics-activity-7539540743342780417-pZlE",
       "author_name": "Rahul kumar",
@@ -1021,9 +1228,9 @@
       "id": "7539333716398170113",
       "linkedin_url": "https://www.linkedin.com/posts/intellifyx_hiring-aiengineer-remotejobs-activity-7539333716398170113-gtif",
       "author_name": "Intelliifyx",
-      "author_profile_url": "https://www.linkedin.com/company/intellifyx",
-      "published_at": "2026-12-17T14:20:32.020Z",
-      "summary": "Intelliifyx is hiring an AI Engineer to build chatbots and voice agents with Python, APIs, RAG, and CRM integrations for a remote role.",
+      "author_profile_url": "",
+      "published_at": "2026-12-17T14:20:32.035Z",
+      "summary": "Intelliifyx is hiring an AI Engineer to build chatbots and voice agents for real estate and service businesses in a remote role.",
       "post_type": "active_opening",
       "poster_intent": "employer_hiring",
       "target_role_match": "direct_target",
@@ -1255,35 +1462,6 @@
       "source_quality": "full_post"
     },
     {
-      "id": "7538951796304687104",
-      "linkedin_url": "https://www.linkedin.com/posts/saidapet-ramesh-ph-d-83688a5_hiring-ai-machinelearning-activity-7538951796304687104-kUmq",
-      "author_name": "Saidapet Ramesh, Ph.D.",
-      "author_profile_url": "https://www.linkedin.com/in/saidapet-ramesh-ph-d-83688a5",
-      "published_at": "2026-12-16T13:02:55.190Z",
-      "summary": "Arm is hiring an AI/ML Automation Engineer in Bengaluru, India to develop AI and machine learning solutions for engineering operations, with responsibilities including Python development, data pipelines, and cloud deployment.",
-      "post_type": "active_opening",
-      "poster_intent": "employer_hiring",
-      "target_role_match": "direct_target",
-      "poster_relationship": "hiring_manager",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "apply_link"
-      ],
-      "role_families": [
-        "AI / Machine Learning"
-      ],
-      "roles": [
-        "AI/ML Automation Engineer"
-      ],
-      "company": "Arm",
-      "locations": [
-        "Bengaluru, India"
-      ],
-      "work_arrangement": "Unspecified",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
       "id": "7538948876016279553",
       "linkedin_url": "https://www.linkedin.com/posts/kingshuk-banerjee-_we-are-hiring-at-nablon-ai-we-are-could-be-activity-7538948876016279553-XEOk",
       "author_name": "Kingshuk Banerjee",
@@ -1436,7 +1614,7 @@
       "linkedin_url": "https://www.linkedin.com/posts/yogesh-dhanwade-405284270_were-hiring-aiml-interns-digiflex-activity-7538845070070915072-skAS",
       "author_name": "Yogesh Dhanwade",
       "author_profile_url": "",
-      "published_at": "2026-12-16T05:58:49.657Z",
+      "published_at": "2026-12-16T05:58:49.672Z",
       "summary": "Digiflex is hiring two AI/ML Interns for a 3-month on-site internship in Indore.",
       "post_type": "active_opening",
       "poster_intent": "employer_hiring",
@@ -1524,12 +1702,12 @@
       "linkedin_url": "https://www.linkedin.com/posts/josh-sacker-4ab2764_hiring-ai-transformation-activity-7538746031937572864-8H18",
       "author_name": "Josh Sacker",
       "author_profile_url": "",
-      "published_at": "2026-12-15T23:25:17.141Z",
-      "summary": "SEEK is hiring for two roles: Senior AI Transformation Manager and Forward Deployed AI Process Engineer, both based in Cremorne, Melbourne or Kuala Lumpur, Malaysia, with hybrid work. One role is a direct AI/ML target, the other is not.",
+      "published_at": "2026-12-15T23:25:17.126Z",
+      "summary": "SEEK is hiring a Senior AI Transformation Manager and Forward Deployed AI Process Engineer for hybrid roles in Cremorne, Melbourne or Kuala Lumpur, Malaysia.",
       "post_type": "active_opening",
       "poster_intent": "employer_hiring",
-      "target_role_match": "mixed_with_target",
-      "poster_relationship": "hiring_manager",
+      "target_role_match": "direct_target",
+      "poster_relationship": "unknown",
       "hiring_manager_name": "",
       "contact_methods": [
         "dm",
@@ -1539,6 +1717,7 @@
         "AI / Machine Learning"
       ],
       "roles": [
+        "Senior AI Transformation Manager",
         "Forward Deployed AI Process Engineer"
       ],
       "company": "SEEK",
@@ -1575,34 +1754,6 @@
       "company": "LinkedIn",
       "locations": [],
       "work_arrangement": "Unspecified",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
-      "id": "7538628309245493249",
-      "linkedin_url": "https://www.linkedin.com/posts/haiderjalal_were-hiring-ai-engineer-full-stack-activity-7538628309245493249-JHmV",
-      "author_name": "Haider Jalal",
-      "author_profile_url": "",
-      "published_at": "2026-12-15T15:37:29.864Z",
-      "summary": "An upcoming 6-month project is hiring an AI Engineer with LLM, RAG, and AI integration experience, and a Full Stack Software Engineer. The AI Engineer role qualifies as a target role; the Full Stack role does not. Work is remote.",
-      "post_type": "active_opening",
-      "poster_intent": "employer_hiring",
-      "target_role_match": "mixed_with_target",
-      "poster_relationship": "hiring_manager",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "dm",
-        "comment"
-      ],
-      "role_families": [
-        "AI / Machine Learning"
-      ],
-      "roles": [
-        "AI Engineer"
-      ],
-      "company": "",
-      "locations": [],
-      "work_arrangement": "Remote",
       "application_links": [],
       "source_quality": "full_post"
     },
@@ -1697,8 +1848,8 @@
       "id": "7538585963468333056",
       "linkedin_url": "https://www.linkedin.com/posts/careers-at-indium_indium-is-hiring-data-analysts-to-work-on-activity-7538585963468333056-xnF5",
       "author_name": "Careers at Indium",
-      "author_profile_url": "https://www.linkedin.com/company/careers-at-indium",
-      "published_at": "2026-12-15T12:49:13.831Z",
+      "author_profile_url": "https://www.linkedin.com/showcase/careers-at-indium/",
+      "published_at": "2026-12-15T12:49:13.844Z",
       "summary": "Indium is hiring Data Analysts for an on-site role in Hyderabad to work on enterprise-scale data challenges and analytics for Fortune 500 companies.",
       "post_type": "active_opening",
       "poster_intent": "company_hiring",
@@ -1784,8 +1935,8 @@
       "linkedin_url": "https://www.linkedin.com/posts/nicolasverschelden_innovation-ai-hiring-activity-7538517407527534592-hBXf",
       "author_name": "Nicolas Verschelden",
       "author_profile_url": "",
-      "published_at": "2026-12-15T08:16:48.819Z",
-      "summary": "Bnode is hiring for an AI Innovation Lead and a Business Innovation Lead. The AI Innovation Lead role qualifies as a target AI/ML role; the Business Innovation Lead does not.",
+      "published_at": "2026-12-15T08:16:48.834Z",
+      "summary": "Bnode is hiring for an AI Innovation Lead and a Business Innovation Lead. The AI Innovation Lead is a target role in AI/ML; the Business Innovation Lead is not. Job links are provided.",
       "post_type": "active_opening",
       "poster_intent": "employer_hiring",
       "target_role_match": "mixed_with_target",
@@ -2014,8 +2165,8 @@
       "linkedin_url": "https://www.linkedin.com/posts/huanranzhou_hiring-ai-physicalai-activity-7538328757321777152-UAe_",
       "author_name": "Stella Zhou",
       "author_profile_url": "https://www.linkedin.com/in/huanranzhou",
-      "published_at": "2026-12-14T19:47:11.120Z",
-      "summary": "LiveX AI is hiring for multiple roles including AI Engineer in Palo Alto, with other positions in engineering, product, design, and go-to-market. The AI Engineer role qualifies as a target AI/ML role.",
+      "published_at": "2026-12-14T19:47:11.106Z",
+      "summary": "LiveX AI is hiring for multiple roles including AI Engineer (target role) and several non-target roles in engineering, product, design, and go-to-market in Palo Alto.",
       "post_type": "active_opening",
       "poster_intent": "employer_hiring",
       "target_role_match": "mixed_with_target",
@@ -2043,7 +2194,7 @@
       "linkedin_url": "https://www.linkedin.com/posts/rabbiya-tariq-9915a6243_were-hiring-ghl-ai-automation-specialist-activity-7538304309256642561-l7wt",
       "author_name": "Rabbiya Tariq",
       "author_profile_url": "",
-      "published_at": "2026-12-14T18:10:02.247Z",
+      "published_at": "2026-12-14T18:10:02.231Z",
       "summary": "Noxlumyn is hiring a GHL & AI Automation Specialist for a remote role focused on AI-powered automation, GoHighLevel workflows, CRM automation, and API integrations.",
       "post_type": "active_opening",
       "poster_intent": "employer_hiring",
@@ -2061,9 +2212,7 @@
         "GHL & AI Automation Specialist"
       ],
       "company": "Noxlumyn",
-      "locations": [
-        "Remote"
-      ],
+      "locations": [],
       "work_arrangement": "Remote",
       "application_links": [],
       "source_quality": "full_post"
@@ -2461,12 +2610,12 @@
       "linkedin_url": "https://www.linkedin.com/posts/raj-kumarg_we-are-hiring-azure-data-engineer-location-activity-7538055966873972736-zjmx",
       "author_name": "Raj Kumar",
       "author_profile_url": "",
-      "published_at": "2026-12-14T01:43:12.793Z",
-      "summary": "An organization is hiring an Azure Data Engineer for a remote role requiring expertise in Azure data services, ETL/ELT pipelines, and DataOps.",
+      "published_at": "2026-12-14T01:43:12.808Z",
+      "summary": "An Azure Data Engineer is being hired for a remote role with expertise in Azure data services, ETL/ELT pipelines, and DataOps.",
       "post_type": "active_opening",
-      "poster_intent": "employer_hiring",
+      "poster_intent": "recruiting_for_client",
       "target_role_match": "direct_target",
-      "poster_relationship": "unknown",
+      "poster_relationship": "recruiter",
       "hiring_manager_name": "",
       "contact_methods": [
         "email"
@@ -2550,7 +2699,7 @@
       "linkedin_url": "https://www.linkedin.com/posts/lisataylor_hiring-gtm-dataengineering-activity-7537833999537311744-TmjQ",
       "author_name": "Lisa Taylor",
       "author_profile_url": "",
-      "published_at": "2026-12-13T11:01:11.656Z",
+      "published_at": "2026-12-13T11:01:11.672Z",
       "summary": "Hyve Group is hiring a Data GTM Engineer, a technical role focused on data quality, HubSpot, and using AI in go-to-market operations, with an apply link provided.",
       "post_type": "active_opening",
       "poster_intent": "employer_hiring",
@@ -2577,12 +2726,12 @@
       "linkedin_url": "https://www.linkedin.com/posts/ali-elhenidy-b15131114_hiring-ai-internship-activity-7537832804680921088-k_s-",
       "author_name": "Ali Elhenidy",
       "author_profile_url": "",
-      "published_at": "2026-12-13T10:56:26.781Z",
+      "published_at": "2026-12-13T10:56:26.796Z",
       "summary": "An AI internship is available in Nasr City, Cairo for final-year students or fresh graduates with experience in Python, deep learning, computer vision, and object detection. The role is hybrid, based in Egypt.",
       "post_type": "active_opening",
       "poster_intent": "sharing_opening",
       "target_role_match": "direct_target",
-      "poster_relationship": "unknown",
+      "poster_relationship": "aggregator",
       "hiring_manager_name": "",
       "contact_methods": [
         "dm"
@@ -2778,13 +2927,13 @@
       "linkedin_url": "https://www.linkedin.com/posts/thibault-martin-27b19b5a_were-hiring-a-global-head-of-ai-deployment-activity-7537299313731768321-MnIv",
       "author_name": "Thibault Martin",
       "author_profile_url": "",
-      "published_at": "2026-12-11T23:36:32.628Z",
-      "summary": "Dust is hiring a Global Head of AI Deployment & Partner Delivery, a leadership role based in Paris or New York, to build and lead deployment and partner delivery for AI solutions.",
+      "published_at": "2026-12-11T23:36:32.643Z",
+      "summary": "Dust is hiring a Global Head of AI Deployment & Partner Delivery, a leadership role based in Paris or New York, to build and lead their AI deployment and partner delivery functions from scratch.",
       "post_type": "active_opening",
       "poster_intent": "employer_hiring",
       "target_role_match": "direct_target",
       "poster_relationship": "hiring_manager",
-      "hiring_manager_name": "",
+      "hiring_manager_name": "Adèle D.",
       "contact_methods": [
         "apply_link"
       ],
@@ -3069,12 +3218,12 @@
       "linkedin_url": "https://www.linkedin.com/posts/cherry-chadda_hiring-ai-bangalore-activity-7537026633288036352-FIOc",
       "author_name": "Cherry Chadda",
       "author_profile_url": "",
-      "published_at": "2026-12-11T05:33:00.558Z",
-      "summary": "Grazitti Interactive is hiring an AI Engineer focused on Agentic AI in Bangalore. The role involves designing and deploying autonomous AI agents using Python, LLMs, and frameworks like LangChain.",
+      "published_at": "2026-12-11T05:33:00.544Z",
+      "summary": "Grazitti Interactive is hiring an AI Engineer – Agentic AI for a role in Bangalore, focusing on building autonomous AI agents using LLMs, LangChain, and RAG.",
       "post_type": "active_opening",
       "poster_intent": "employer_hiring",
       "target_role_match": "direct_target",
-      "poster_relationship": "recruiter",
+      "poster_relationship": "hiring_manager",
       "hiring_manager_name": "",
       "contact_methods": [
         "email"
@@ -3449,7 +3598,7 @@
       "linkedin_url": "https://www.linkedin.com/posts/danny-walton_hiring-ai-creditrisk-activity-7536757308983468033-STbq",
       "author_name": "Danny Walton",
       "author_profile_url": "",
-      "published_at": "2026-12-10T11:42:48.640Z",
+      "published_at": "2026-12-10T11:42:48.623Z",
       "summary": "Mal is hiring a Head of Credit Intelligence and a Credit Intelligence Lead to build AI- and ML-driven credit systems for a Sharia-compliant neobank.",
       "post_type": "active_opening",
       "poster_intent": "employer_hiring",
@@ -3734,6 +3883,33 @@
         "San Francisco"
       ],
       "work_arrangement": "On-site",
+      "application_links": [],
+      "source_quality": "full_post"
+    },
+    {
+      "id": "7536540222537281536",
+      "linkedin_url": "https://www.linkedin.com/posts/tylerhagens_hiring-ai-solutionsarchitect-activity-7536540222537281536-Jbru",
+      "author_name": "Tyler Hagens",
+      "author_profile_url": "https://www.linkedin.com/in/tylerhagens",
+      "published_at": "2026-12-09T21:20:11.198Z",
+      "summary": "GMI Cloud is hiring a Senior AI Solutions Architect for a role involving AI infrastructure, GPU computing, and cloud architecture with customer engagement.",
+      "post_type": "active_opening",
+      "poster_intent": "employer_hiring",
+      "target_role_match": "direct_target",
+      "poster_relationship": "hiring_manager",
+      "hiring_manager_name": "",
+      "contact_methods": [
+        "apply_link"
+      ],
+      "role_families": [
+        "AI / Machine Learning"
+      ],
+      "roles": [
+        "Senior AI Solutions Architect"
+      ],
+      "company": "GMI Cloud",
+      "locations": [],
+      "work_arrangement": "Unspecified",
       "application_links": [],
       "source_quality": "full_post"
     },
@@ -4160,401 +4336,6 @@
       "company": "Nordstrom",
       "locations": [],
       "work_arrangement": "Unspecified",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
-      "id": "7536141207639531520",
-      "linkedin_url": "https://www.linkedin.com/posts/ankush-kumar-98332a113_hiring-contract-activity-7536141207639531520-Wunv",
-      "author_name": "Ankush Kumar",
-      "author_profile_url": "",
-      "published_at": "2026-12-08T18:54:38.618Z",
-      "summary": "A contract AI/ML Architect role is available for an on-site position in Sailsbury, Maryland. Candidates are directed to email their resume to ankush@tekishub.com.",
-      "post_type": "active_opening",
-      "poster_intent": "recruiting_for_client",
-      "target_role_match": "direct_target",
-      "poster_relationship": "recruiter",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "email"
-      ],
-      "role_families": [
-        "AI / Machine Learning"
-      ],
-      "roles": [
-        "AI/ML Architect"
-      ],
-      "company": "",
-      "locations": [
-        "Sailsbury, Maryland"
-      ],
-      "work_arrangement": "On-site",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
-      "id": "7536129163691401216",
-      "linkedin_url": "https://www.linkedin.com/posts/nikhil-nandoskar_hiring-ai-machinelearning-activity-7536129163691401216-rZJz",
-      "author_name": "Nikhil Nandoskar",
-      "author_profile_url": "https://www.linkedin.com/in/nikhil-nandoskar",
-      "published_at": "2026-12-08T18:06:47.132Z",
-      "summary": "Ford Motor Company is hiring an AI Engineer for a hybrid role with a focus on ML, data science, and LLM applications at scale.",
-      "post_type": "active_opening",
-      "poster_intent": "employer_hiring",
-      "target_role_match": "direct_target",
-      "poster_relationship": "hiring_manager",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "dm"
-      ],
-      "role_families": [
-        "AI / Machine Learning"
-      ],
-      "roles": [
-        "AI Engineer"
-      ],
-      "company": "Ford Motor Company",
-      "locations": [],
-      "work_arrangement": "Hybrid",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
-      "id": "7536118695719305216",
-      "linkedin_url": "https://www.linkedin.com/posts/florianreiners_hiring-fullstack-ai-activity-7536118695719305216-eH9r",
-      "author_name": "Florian Reiners",
-      "author_profile_url": "",
-      "published_at": "2026-12-08T17:25:11.373Z",
-      "summary": "A company is hiring AI-native full-stack engineers for an on-site role in Freiburg im Breisgau, with real ownership and direct work with founders.",
-      "post_type": "active_opening",
-      "poster_intent": "employer_hiring",
-      "target_role_match": "direct_target",
-      "poster_relationship": "hiring_manager",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "apply_link",
-        "dm"
-      ],
-      "role_families": [
-        "AI / Machine Learning"
-      ],
-      "roles": [
-        "full-stack engineer"
-      ],
-      "company": "",
-      "locations": [
-        "Freiburg im Breisgau"
-      ],
-      "work_arrangement": "On-site",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
-      "id": "7536118281427116032",
-      "linkedin_url": "https://www.linkedin.com/posts/beth-erickson-0b1b6b37_optum-ai-science-is-hiring-check-out-our-activity-7536118281427116032-_niE",
-      "author_name": "Beth Erickson",
-      "author_profile_url": "https://www.linkedin.com/in/beth-erickson-0b1b6b37",
-      "published_at": "2026-12-08T17:23:32.598Z",
-      "summary": "Optum AI Science is hiring for multiple AI/ML roles including research, applied science, engineering, and leadership positions, with application links provided.",
-      "post_type": "active_opening",
-      "poster_intent": "sharing_opening",
-      "target_role_match": "direct_target",
-      "poster_relationship": "team_member",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "apply_link"
-      ],
-      "role_families": [
-        "AI / Machine Learning"
-      ],
-      "roles": [
-        "AI/ML Research Intern - PHD Level",
-        "Lead AI/ML Applied Scientist",
-        "Sr. Director - AI/ML Engineering - Applied AI",
-        "Senior AI/ML Engineer",
-        "Senior AI/ML Applied Scientist"
-      ],
-      "company": "Optum",
-      "locations": [],
-      "work_arrangement": "Unspecified",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
-      "id": "7536101062030626817",
-      "linkedin_url": "https://www.linkedin.com/posts/shaneausleybutler_comcast-is-hiring-a-data-and-ai-leader-to-activity-7536101062030626817-hn_p",
-      "author_name": "Shane Butler",
-      "author_profile_url": "https://www.linkedin.com/in/shaneausleybutler",
-      "published_at": "2026-12-08T16:15:07.174Z",
-      "summary": "Shane Butler shares 8 data and AI leadership roles at companies including Comcast, Intuitive, Reddit, MongoDB, Affirm, Mayo Clinic, and Levi Strauss & Co., with hybrid and remote options across the US.",
-      "post_type": "active_opening",
-      "poster_intent": "sharing_opening",
-      "target_role_match": "direct_target",
-      "poster_relationship": "aggregator",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "apply_link"
-      ],
-      "role_families": [
-        "AI / Machine Learning",
-        "Analytics",
-        "Data Engineering"
-      ],
-      "roles": [
-        "Executive Director, Data & AI Governance, Architecture and Products",
-        "Director Finance AI & Data Governance",
-        "Senior Manager, Growth Marketing Strategy & Analytics",
-        "Senior Director, Analytics",
-        "Analytics Manager, Full Stack",
-        "Director, Data & AI Enablement and Adoption",
-        "Director, Enterprise Master Data & Semantic Intelligence",
-        "Director, Data Governance"
-      ],
-      "company": "Comcast",
-      "locations": [
-        "DC",
-        "Denver",
-        "multiple US offices",
-        "Sunnyvale",
-        "remote US",
-        "New York",
-        "CA",
-        "WA",
-        "NY",
-        "NJ"
-      ],
-      "work_arrangement": "Hybrid",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
-      "id": "7536098298412113922",
-      "linkedin_url": "https://www.linkedin.com/posts/brittweinstein_im-hiring-for-remote-ai-security-roles-activity-7536098298412113922-0MhU",
-      "author_name": "Brittany Weinstein Molz",
-      "author_profile_url": "https://www.linkedin.com/in/brittweinstein",
-      "published_at": "2026-12-08T16:04:08.276Z",
-      "summary": "Ascension is hiring for remote AI security roles focused on securing AI systems, seeking technical and strategic candidates with security expertise in application security, incident response, or security architecture.",
-      "post_type": "active_opening",
-      "poster_intent": "employer_hiring",
-      "target_role_match": "direct_target",
-      "poster_relationship": "hiring_manager",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "dm"
-      ],
-      "role_families": [
-        "AI Security"
-      ],
-      "roles": [
-        "AI security roles"
-      ],
-      "company": "Ascension",
-      "locations": [],
-      "work_arrangement": "Remote",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
-      "id": "7536080219875495936",
-      "linkedin_url": "https://www.linkedin.com/posts/ivan-madera-b63b018_intessera-hiring-ai-activity-7536080219875495936-L0wW",
-      "author_name": "Ivan Madera",
-      "author_profile_url": "https://www.linkedin.com/in/ivan-madera-b63b018",
-      "published_at": "2026-12-08T14:52:18.017Z",
-      "summary": "Intessera is hiring for two U.S.-based remote roles: Founding Principal Engineer — AI Platform & Enterprise Architecture and Forward Deployed Engineer — AI & Advanced Manufacturing.",
-      "post_type": "active_opening",
-      "poster_intent": "company_hiring",
-      "target_role_match": "direct_target",
-      "poster_relationship": "company_page",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "apply_link"
-      ],
-      "role_families": [
-        "AI / Machine Learning"
-      ],
-      "roles": [
-        "Founding Principal Engineer — AI Platform & Enterprise Architecture",
-        "Forward Deployed Engineer — AI & Advanced Manufacturing"
-      ],
-      "company": "Intessera",
-      "locations": [],
-      "work_arrangement": "Remote",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
-      "id": "7536076621129285632",
-      "linkedin_url": "https://www.linkedin.com/posts/regu-raman-s-k-49b5408_cognizant-hiring-activity-7536076621129285632-ovYK",
-      "author_name": "Regu Raman S K",
-      "author_profile_url": "",
-      "published_at": "2026-12-08T14:38:00.009Z",
-      "summary": "Cognizant is hiring for Data Analyst, Data Modeler, and Data Architect positions in an offshore location.",
-      "post_type": "active_opening",
-      "poster_intent": "employer_hiring",
-      "target_role_match": "direct_target",
-      "poster_relationship": "unknown",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "unspecified"
-      ],
-      "role_families": [
-        "Data Engineering"
-      ],
-      "roles": [
-        "Data Analyst",
-        "Data modeler",
-        "Data Architect"
-      ],
-      "company": "Cognizant",
-      "locations": [],
-      "work_arrangement": "Unspecified",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
-      "id": "7536025426129932288",
-      "linkedin_url": "https://www.linkedin.com/posts/mag%C3%AD-lloren%C3%A7-clav%C3%A9-badia-1985731_we-are-hiring-head-of-artificial-intelligence-activity-7536025426129932288-H4LA",
-      "author_name": "Magí LLorenç Clavé Badia",
-      "author_profile_url": "",
-      "published_at": "2026-12-08T11:14:34.169Z",
-      "summary": "The European Investment Bank (EIB) Group is hiring a Head of Artificial Intelligence, based in Luxembourg, to lead AI adoption and scale capabilities across the organization.",
-      "post_type": "active_opening",
-      "poster_intent": "employer_hiring",
-      "target_role_match": "direct_target",
-      "poster_relationship": "unknown",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "apply_link"
-      ],
-      "role_families": [
-        "AI / Machine Learning"
-      ],
-      "roles": [
-        "Head of Artificial Intelligence"
-      ],
-      "company": "European Investment Bank (EIB) Group",
-      "locations": [
-        "Luxembourg"
-      ],
-      "work_arrangement": "On-site",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
-      "id": "7536024215465086976",
-      "linkedin_url": "https://www.linkedin.com/posts/parangoma-bhattacharjee_we-are-hiring-engineer-ai-multimedia-activity-7536024215465086976-kQAm",
-      "author_name": "Parangoma Bhattacharjee",
-      "author_profile_url": "",
-      "published_at": "2026-12-08T11:09:45.525Z",
-      "summary": "Ittiam is hiring an Engineer - AI & Multimedia in Bengaluru to work on video codecs, AI/ML, imaging, video analytics, and generative AI, requiring experience in deep learning for video and image processing with Python and C++.",
-      "post_type": "active_opening",
-      "poster_intent": "employer_hiring",
-      "target_role_match": "direct_target",
-      "poster_relationship": "hiring_manager",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "dm",
-        "email"
-      ],
-      "role_families": [
-        "AI / Machine Learning"
-      ],
-      "roles": [
-        "Engineer - AI & Multimedia"
-      ],
-      "company": "Ittiam",
-      "locations": [
-        "Bengaluru"
-      ],
-      "work_arrangement": "Unspecified",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
-      "id": "7536005290752851968",
-      "linkedin_url": "https://www.linkedin.com/posts/betty-underwood-events_our-team-at-starcount-are-hiring-a-data-product-activity-7536005290752851968-Z9PP",
-      "author_name": "Betty Underwood",
-      "author_profile_url": "",
-      "published_at": "2026-12-08T09:54:33.522Z",
-      "summary": "Starcount is hiring a Data Product Lead for a hybrid role in London, involving hands-on coding, mentoring engineers, and shaping the product roadmap to help clients understand audience behavior.",
-      "post_type": "active_opening",
-      "poster_intent": "employer_hiring",
-      "target_role_match": "direct_target",
-      "poster_relationship": "team_member",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "apply_link"
-      ],
-      "role_families": [
-        "Data Science"
-      ],
-      "roles": [
-        "Data Product Lead"
-      ],
-      "company": "Starcount",
-      "locations": [
-        "London"
-      ],
-      "work_arrangement": "Hybrid",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
-      "id": "7535969198024454144",
-      "linkedin_url": "https://www.linkedin.com/posts/luceneainepal_hiring-ml-machine-learning-engineer-lead-activity-7535969198024454144-qXYW",
-      "author_name": "Lucene AI Nepal",
-      "author_profile_url": "",
-      "published_at": "2026-12-08T07:31:08.345Z",
-      "summary": "Lucene AI Nepal is hiring a Machine Learning Engineer Lead for a remote role.",
-      "post_type": "active_opening",
-      "poster_intent": "employer_hiring",
-      "target_role_match": "direct_target",
-      "poster_relationship": "unknown",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "unspecified"
-      ],
-      "role_families": [
-        "AI / Machine Learning"
-      ],
-      "roles": [
-        "Machine Learning engineer lead"
-      ],
-      "company": "Lucene AI Nepal",
-      "locations": [
-        "Remote"
-      ],
-      "work_arrangement": "Remote",
-      "application_links": [],
-      "source_quality": "full_post"
-    },
-    {
-      "id": "7535960207437451265",
-      "linkedin_url": "https://www.linkedin.com/posts/naveen-recruiter_were-hiring-senior-mlops-engineer-machine-activity-7535960207437451265-nhub",
-      "author_name": "Naveen Gupta",
-      "author_profile_url": "",
-      "published_at": "2026-12-08T06:55:24.822Z",
-      "summary": "A Senior MLOps Engineer is being hired for a remote role focused on deploying and scaling ML models, building AWS-based ML services, and developing AI-powered platforms.",
-      "post_type": "active_opening",
-      "poster_intent": "recruiting_for_client",
-      "target_role_match": "direct_target",
-      "poster_relationship": "recruiter",
-      "hiring_manager_name": "",
-      "contact_methods": [
-        "dm",
-        "email"
-      ],
-      "role_families": [
-        "AI / Machine Learning"
-      ],
-      "roles": [
-        "Senior MLOps Engineer"
-      ],
-      "company": "",
-      "locations": [
-        "Remote"
-      ],
-      "work_arrangement": "Remote",
       "application_links": [],
       "source_quality": "full_post"
     }
